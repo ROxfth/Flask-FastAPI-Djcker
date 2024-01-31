@@ -29,15 +29,29 @@ hello wo
 hello world!
 """
 
+import os
+
 from flask import Flask
 
-app = Flask(__name__)
+app: Flask = Flask(__name__)
+abs_path: str = os.path.abspath('simple.txt')
 
 
 @app.route("/head_file/<int:size>/<path:relative_path>")
-def head_file(size: int, relative_path: str):
-    ...
+def head_file(size: int, relative_path: str) -> str:
+    """
+    Endpoint, показывающий превью файла.
+
+    :param size: Размер файла в символах
+    :param relative_path: Абсолютный путь файла
+    :return: абсолютный путь и размер файла в символах, первые SIZE символов из файла
+    """
+
+    with open(relative_path, 'r') as relative_file:
+        result: str = relative_file.read(size)
+        fin_size: int = len(result)
+        return f'<b>{relative_path}</b> {fin_size}<br>{result}'
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     app.run(debug=True)

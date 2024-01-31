@@ -15,13 +15,28 @@ Endpoint должен вернуть текст «Максимальное пе�
 
 from flask import Flask
 
-app = Flask(__name__)
+app: Flask = Flask(__name__)
 
 
-@app.route("/max_number/...")
-def max_number():
-    ...
+@app.route('/max_number/<path:numbers>')
+def max_number(numbers: str) -> str:
+    """
+    Endpoint, /max_number/<path:numbers>, который возвращает строку с максимальным числом.
+
+    :param numbers: Список чисел, разделённых слешем
+    :return: Максимальное число
+    """
+
+    str_split: list[str] = numbers.split('/')
+    result: list = list()
+    for symbol in str_split:
+        try:
+            if symbol.isdigit():
+                result.append(int(symbol))
+        except ValueError:
+            return 'Ошибка, должны быть целые числа.'
+    return f'Максимальное переданное число: <i>{max(result)}</i>'
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     app.run(debug=True)

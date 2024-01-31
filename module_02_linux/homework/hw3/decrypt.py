@@ -38,7 +38,40 @@ import sys
 
 
 def decrypt(encryption: str) -> str:
-    ...
+    """
+    Функция-дешифратор, которая принимает на вход шифр в виде строки, а возвращает расшифрованное сообщение.
+
+    :param encryption: Шифр в виде строки
+    :return: Расшифрованное сообщение
+    """
+
+    new_str: str = ''
+    index: int = 0
+    start_index: int = 0
+    while index < len(encryption):
+        if encryption[index] == '.':
+            start_index = index
+            while True:
+                if index == len(encryption) - 1 and encryption[index] == '.':
+                    index += 1
+                    break
+                elif index == len(encryption) - 1 or encryption[index] != '.':
+                    break
+                index += 1
+            elements_to_remove = start_index - (index - start_index) // 2
+            if elements_to_remove < 0:
+                if len(new_str) < abs(elements_to_remove):
+                    new_str = ''
+                else:
+                    new_str = new_str[:len(new_str) + elements_to_remove]
+            else:
+                new_str += encryption[:elements_to_remove]
+            encryption = encryption[index:]
+            index = 0
+        index += 1
+    if encryption:
+        new_str += encryption
+    return new_str
 
 
 if __name__ == '__main__':
