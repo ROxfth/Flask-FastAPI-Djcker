@@ -1,18 +1,18 @@
-from module_03_ci_culture_beginning.materials.testing_age.social_age import get_social_status
+from materials.testing_age.social_age import get_social_status
 
 
 def check_if_can_get_child_status():
-    age = 33
-    expected_res = 'ребенок'
-    function_res = get_social_status(age)
-    assert expected_res == function_res, 'Not matched'
+    age: int = 8
+    expected_res: str = 'ребенок'
+    function_res: str = get_social_status(age)
+    assert expected_res == function_res, 'Not matched(Не соответствует)'
 
 
 def check_if_can_get_adult_status():
-    age = 33
-    expected_res = 'взрослый'
-    function_res = get_social_status(age)
-    assert expected_res == function_res, 'Not matched'
+    age: int = 33
+    expected_res: str = 'взрослый'
+    function_res: str = get_social_status(age)
+    assert expected_res == function_res, 'Not matched(Не соответствует)'
 
 
 if __name__ == '__main__':

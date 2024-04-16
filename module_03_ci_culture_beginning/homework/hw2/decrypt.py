@@ -2,6 +2,7 @@ import sys
 
 
 def decrypt(encryption: str) -> str:
+    """Функция для декодирования текста."""
     result: list = []
     dots: int = 0
     for symbol in encryption:

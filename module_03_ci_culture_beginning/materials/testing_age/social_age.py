@@ -1,16 +1,16 @@
 def get_social_status(age):
     if not isinstance(age, (float, int)):
-        raise ValueError('Please provide a number')
+        raise ValueError('Введите число!')
 
     if age < 0:
-        raise ValueError("Check age")
+        raise ValueError('Возраст не может быть меньше 0.')
     elif 0 <= age < 13:
-        return "ребенок"
+        return 'ребенок'
     elif 13 <= age < 18:
-        return "подросток"
+        return 'подросток'
     elif 18 <= age < 50:
-        return "взрослый"
+        return 'взрослый'
     elif 50 <= age < 65:
-        return "пожилой"
+        return 'пожилой'
     else:
-        return "пенсионер"
+        return 'пенсионер'
