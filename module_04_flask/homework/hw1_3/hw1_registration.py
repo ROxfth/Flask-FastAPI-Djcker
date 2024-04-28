@@ -12,7 +12,7 @@ from typing import Any
 from flask import Flask
 from flask_wtf import FlaskForm
 from wtforms import IntegerField, StringField
-from wtforms.validators import Email, InputRequired, NumberRange
+from wtforms.validators import Email, InputRequired
 from hw2_validators import number_length, NumberLength
 
 app: Flask = Flask(__name__)
@@ -22,7 +22,7 @@ class RegistrationForm(FlaskForm):
     """Класс валидации полей вводов."""
     email: StringField = StringField(validators=[InputRequired(), Email('Не корректный email.')])
     phone: IntegerField = IntegerField(validators=[InputRequired(), NumberLength(
-        minimum=1000000000, maximum=9999999999, message='Телефон введен не верно.'
+        minimum=2, maximum=10
     )])
     name: StringField = StringField(validators=[InputRequired()])
     address: StringField = StringField(validators=[InputRequired()])
