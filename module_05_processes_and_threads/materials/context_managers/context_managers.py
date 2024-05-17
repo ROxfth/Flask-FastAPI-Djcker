@@ -1,4 +1,3 @@
-
 def naive_approach():
     f = open('file.txt', 'w')
     f.write('Ping')

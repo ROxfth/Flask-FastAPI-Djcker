@@ -5,9 +5,7 @@
 """
 
 import unittest
-
 from flask.testing import FlaskClient
-
 from hw1_registration import app
 
 

@@ -11,11 +11,11 @@ class SavedFile:
         return self.file
 
     def __exit__(self, type, value, traceback):
-        print("Exception {} has been handled".format(type))
+        print(f"Exception {type} has been handled")
         self.file.close()
         return True
 
 
 if __name__ == '__main__':
     with SavedFile('some', 'w') as f:
-        f.undefined('hello')
+        f.write('hello')

@@ -10,14 +10,15 @@
 которая на вход принимает порт и запускает по нему сервер. Если порт будет занят,
 она должна найти процесс по этому порту, завершить его и попытаться запустить сервер ещё раз.
 """
-from typing import List
-
+import os
+import signal
+import subprocess
 from flask import Flask
 
-app = Flask(__name__)
+app: Flask = Flask(__name__)
 
 
-def get_pids(port: int) -> List[int]:
+def get_pids(port: int) -> list[int]:
     """
     Возвращает список PID процессов, занимающих переданный порт
     @param port: порт
@@ -26,9 +27,9 @@ def get_pids(port: int) -> List[int]:
     if not isinstance(port, int):
         raise ValueError
 
-    pids: List[int] = []
-    ...
-    return pids
+    process = subprocess.Popen(['lsof', '+wt', '-i', f':{port}'], stdout=subprocess.PIPE)
+    pid_list_raw = process.communicate()[0].decode().strip().split('\n')
+    return [int(pid) for pid in pid_list_raw if pid != '']
 
 
 def free_port(port: int) -> None:
@@ -36,8 +37,9 @@ def free_port(port: int) -> None:
     Завершает процессы, занимающие переданный порт
     @param port: порт
     """
-    pids: List[int] = get_pids(port)
-    ...
+    pids: list[int] = get_pids(port)
+    for pid in pids:
+        os.kill(pid, signal.SIGKILL)
 
 
 def run(port: int) -> None:

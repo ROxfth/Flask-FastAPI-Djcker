@@ -7,4 +7,6 @@ result = 0
 for n in range(1, 11):
     result += n ** 2
 
+print(open(__file__).read())
+
 # Secret magic code
