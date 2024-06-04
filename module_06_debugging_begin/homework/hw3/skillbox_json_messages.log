@@ -1,0 +1,3 @@
+{"time": 12:24:32, "level": INFO, "message": "Сообщение"}
+{"time": 12:24:32, "level": ERROR, "message": "Кавычка)\""}
+{"time": 12:24:32, "level": DEBUG, "message": "Еще одно сообщение"}

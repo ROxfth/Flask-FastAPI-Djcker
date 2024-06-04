@@ -17,14 +17,36 @@
 Напишите функцию my_t9, которая принимает на вход строку, состоящую из цифр 2–9,
 и возвращает список слов английского языка, которые можно получить из этой последовательности цифр.
 """
+import re
 from typing import List
+
+T9_COMBINATIONS: dict[int, str] = {
+    2: '[abc]',
+    3: '[def]',
+    4: '[ghi]',
+    5: '[jkl]',
+    6: '[mno]',
+    7: '[pqrs]',
+    8: '[tuv]',
+    9: '[wxyz]',
+}
 
 
 def my_t9(input_numbers: str) -> List[str]:
-    ...
+    """
+    Функция для т9 клавиатуры.
+    :param input_numbers: str - цифры вводимые на клавиатуре
+    :return: List[str] - список слов английского языка
+    """
+    with open('../english_words', 'r') as english_words:
+        all_words = english_words.readlines()
+    letters: map[str] = map(lambda number: T9_COMBINATIONS[int(number)], input_numbers)
+    word_str: str = '^' + ''.join(letters) + '$'
+    return [word for word in all_words if re.search(word_str, word, re.IGNORECASE)]
 
 
 if __name__ == '__main__':
-    numbers: str = input()
+    numbers: str = '22736368'
     words: List[str] = my_t9(numbers)
     print(*words, sep='\n')
+

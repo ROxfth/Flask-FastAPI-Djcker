@@ -1,41 +1,54 @@
 import csv
+import logging
 from typing import Optional
 
 from flask import Flask
 from werkzeug.exceptions import InternalServerError
 
 app = Flask(__name__)
+logger = logging.getLogger('bank_api')
 
 
-@app.route("/bank_api/<branch>/<int:person_id>")
+@app.route('/bank_api/<branch>/<int:person_id>')
 def bank_api(branch: str, person_id: int):
-    branch_card_file_name = f"bank_data/{branch}.csv"
+    logger.debug(f'Request {person_id} from {branch}')
 
-    with open(branch_card_file_name, "r") as fi:
-        csv_reader = csv.DictReader(fi, delimiter=",")
+    branch_card_file_name = f'bank_data/{branch}.csv'
+
+    with open(branch_card_file_name, 'r') as fi:
+        logger.debug(f'Successfully opened {branch}')
+        csv_reader = csv.DictReader(fi, delimiter=',')
 
         for record in csv_reader:
-            if int(record["id"]) == person_id:
-                return record["name"]
+            if int(record['id']) == person_id:
+                logger.debug(f'Successfully found card for {person_id}')
+                return record['name']
         else:
-            return "Person not found", 404
+            logger.debug(f'Person with id={person_id} has not found in {branch}')
+            return 'Person not found', 404
 
 
 @app.errorhandler(InternalServerError)
 def handle_exception(e: InternalServerError):
-    original: Optional[Exception] = getattr(e, "original_exception", None)
+    logger.error(f'Handler uncaught exception.')
+    original: Optional[Exception] = getattr(e, 'original_exception', None)
 
     if isinstance(original, FileNotFoundError):
-        with open("invalid_error.log", "a") as fo:
-            fo.write(
-                    f"Tried to access {original.filename}. Exception info: {original.strerror}\n"
-            )
+        logger.error(
+                f'Tried to access {original.filename}. Exception info: {original.strerror}\n'
+        )
     elif isinstance(original, OSError):
-        with open("invalid_error.log", "a") as fo:
-            fo.write(f"Unable to access a card. Exception info: {original.strerror}\n")
+        logger.error(f'Unable to access a card. Exception info: {original.strerror}\n')
 
-    return "Internal server error", 500
+    return 'Internal server error', 500
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
+    logging.basicConfig(
+        level=logging.DEBUG,  # level=logging.DEBUG - возможность осмотра всех логов, а не по приоритету
+        filename='banking.log',  # filename='banking.log' - запись лога в файл 'banking.log'
+        format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'  # формат записи в файл лог
+    )
+
+    logger.info('Started bank_api server')
     app.run()

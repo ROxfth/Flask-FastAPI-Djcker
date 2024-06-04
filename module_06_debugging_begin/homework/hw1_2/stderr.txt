@@ -1,0 +1,59 @@
+19:49:52 - password_checker - INFO - Вы пытаетесь аутентифицироваться в Skillbox
+19:49:52 - password_checker - INFO - У вас есть 3 попыток
+19:49:52 - password_checker - DEBUG - Начало input_and_check_password
+19:49:57 - password_checker - INFO - Пароль dfrgae465645fh является надежным.
+19:49:57 - password_checker - INFO - У вас есть 2 попыток
+19:49:57 - password_checker - DEBUG - Начало input_and_check_password
+19:50:05 - password_checker - WARNING - Пароль fghsr4657militarism является не надежным!
+19:50:05 - password_checker - WARNING - Вы ввели слишком слабый пароль
+19:50:05 - password_checker - INFO - У вас есть 1 попыток
+19:50:05 - password_checker - DEBUG - Начало input_and_check_password
+19:50:14 - password_checker - INFO - Пароль 098f6bcd4621d373cade4e832627b4f6 является надежным.
+19:50:14 - password_checker - ERROR - Пользователь трижды ввёл не правильный пароль!
+17:21:12 - password_checker - INFO - Вы пытаетесь аутентифицироваться в Skillbox
+17:21:12 - password_checker - INFO - У вас есть 3 попыток
+17:21:12 - password_checker - DEBUG - Начало input_and_check_password
+17:21:21 - password_checker - INFO - Пароль 098f6bcd4621d373cade4e832627b4f6 является надежным.
+17:21:21 - password_checker - WARNING - Вы ввели слишком слабый пароль
+17:21:21 - password_checker - INFO - У вас есть 2 попыток
+17:21:21 - password_checker - DEBUG - Начало input_and_check_password
+17:21:27 - password_checker - INFO - Пароль 098f6bcd4621d373cade4e83262ert7b4f6 является надежным.
+17:21:27 - password_checker - WARNING - Вы ввели слишком слабый пароль
+17:21:27 - password_checker - INFO - У вас есть 1 попыток
+17:21:27 - password_checker - DEBUG - Начало input_and_check_password
+17:21:37 - password_checker - WARNING - Пароль 098f6bcd4621d373cadsex627b4f6 является не надежным!
+17:21:37 - password_checker - ERROR - Пользователь трижды ввёл не правильный пароль!
+11:59:26 - password_checker - INFO - Вы пытаетесь аутентифицироваться в Skillbox
+11:59:26 - password_checker - INFO - У вас есть 3 попыток
+11:59:26 - password_checker - DEBUG - Начало input_and_check_password
+11:59:29 - password_checker - INFO - Пароль ghyj является надежным.
+11:59:29 - password_checker - WARNING - Вы ввели слишком слабый пароль
+11:59:29 - password_checker - INFO - У вас есть 2 попыток
+11:59:29 - password_checker - DEBUG - Начало input_and_check_password
+11:59:31 - password_checker - INFO - Пароль aer является надежным.
+11:59:31 - password_checker - WARNING - Вы ввели слишком слабый пароль
+11:59:31 - password_checker - INFO - У вас есть 1 попыток
+11:59:31 - password_checker - DEBUG - Начало input_and_check_password
+11:59:36 - password_checker - INFO - Пароль sex является надежным.
+11:59:36 - password_checker - WARNING - Вы ввели слишком слабый пароль
+11:59:36 - password_checker - ERROR - Пользователь трижды ввёл не правильный пароль!
+11:59:57 - password_checker - INFO - Вы пытаетесь аутентифицироваться в Skillbox
+11:59:57 - password_checker - INFO - У вас есть 3 попыток
+11:59:57 - password_checker - DEBUG - Начало input_and_check_password
+12:00:01 - password_checker - INFO - Пароль we является надежным.
+12:00:01 - password_checker - WARNING - Вы ввели слишком слабый пароль
+12:00:01 - password_checker - INFO - У вас есть 2 попыток
+12:00:01 - password_checker - DEBUG - Начало input_and_check_password
+13:38:51 - password_checker - INFO - Вы пытаетесь аутентифицироваться в Skillbox
+13:38:51 - password_checker - INFO - У вас есть 3 попыток
+13:38:51 - password_checker - DEBUG - Начало input_and_check_password
+13:38:55 - password_checker - INFO - Пароль ыкегцы является надежным.
+13:38:55 - password_checker - WARNING - Вы ввели слишком слабый пароль
+13:38:55 - password_checker - INFO - У вас есть 2 попыток
+13:38:55 - password_checker - DEBUG - Начало input_and_check_password
+13:38:56 - password_checker - INFO - Пароль ыке является надежным.
+13:38:56 - password_checker - WARNING - Вы ввели слишком слабый пароль
+13:38:56 - password_checker - INFO - У вас есть 1 попыток
+13:38:56 - password_checker - DEBUG - Начало input_and_check_password
+13:38:56 - password_checker - WARNING - Вы ввели пустой пароль.
+13:38:56 - password_checker - ERROR - Пользователь трижды ввёл не правильный пароль!

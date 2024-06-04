@@ -7,7 +7,7 @@ from wtforms.validators import InputRequired
 
 app = Flask(__name__)
 
-logger = logging.getLogger("divider")
+logger = logging.getLogger("divider")  # создание объекта логирования
 
 
 class DivideForm(FlaskForm):
@@ -28,6 +28,11 @@ def divide():
 
     logger.error(f"Form is not valid, error={form.errors}")
     return f"Bad request", 400
+
+
+# @app.errorhandler(ZeroDivisionError)
+# def handle_exception(e: ZeroDivisionError):
+#     return f"{e}, на ноль делить нельзя!", 400
 
 
 @app.errorhandler(ZeroDivisionError)

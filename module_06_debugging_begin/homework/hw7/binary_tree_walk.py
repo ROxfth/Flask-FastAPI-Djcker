@@ -18,6 +18,7 @@ def restore_tree(path_to_log_file: str) -> BinaryTreeNode:
 import itertools
 import logging
 import random
+import re
 from collections import deque
 from dataclasses import dataclass
 from typing import Optional
@@ -27,6 +28,7 @@ logger = logging.getLogger("tree_walk")
 
 @dataclass
 class BinaryTreeNode:
+    """Класс бинарного дерева."""
     val: int
     left: Optional["BinaryTreeNode"] = None
     right: Optional["BinaryTreeNode"] = None
@@ -36,6 +38,10 @@ class BinaryTreeNode:
 
 
 def walk(root: BinaryTreeNode):
+    """
+    Функция, которая обходит бинарное дерево по уровням, при этом записывая в логи номер посещаемого узла и номера его
+    потомков.
+    """
     queue = deque([root])
 
     while queue:
@@ -60,6 +66,9 @@ counter = itertools.count(random.randint(1, 10 ** 6))
 
 
 def get_tree(max_depth: int, level: int = 1) -> Optional[BinaryTreeNode]:
+    """
+    Функция, возвращающая корень бинарного дерева.
+    """
     if max_depth == 0:
         return None
 
@@ -71,15 +80,44 @@ def get_tree(max_depth: int, level: int = 1) -> Optional[BinaryTreeNode]:
 
 
 def restore_tree(path_to_log_file: str) -> BinaryTreeNode:
-    pass
+    """
+    Функция, которая принимает на вход путь до файла с логами в виде строки, а возвращает корень восстановленного
+    бинарного дерева.
+    :param path_to_log_file: str - путь до файла с логами
+    :return: - возвращает корень бинарного дерева в виде объекта BinaryTreeNode.
+    """
+    with open(path_to_log_file, 'r') as log_file:
+        line = log_file.readline()
+        root_value = int(re.findall(r'(\d+)', line)[0])
+        root_node = BinaryTreeNode(val=root_value)
+        queue = deque([root_node])
+        tree = {root_value: root_node}
+
+        while queue:
+            line = log_file.readline()
+            match = re.findall(r'(\d+)', line)
+            if line.startswith('INFO'):
+                tree[int(match[0])] = BinaryTreeNode(int(match[0]))
+                queue.popleft()
+            elif 'right' in line:
+                queue.append(BinaryTreeNode(val=int(match[1]), left=None, right=queue[0]))
+            elif 'left' in line:
+                queue.append(BinaryTreeNode(val=int(match[1]), left=queue[0], right=None))
+            else:
+                queue.popleft()
+                break
+
+    return root_node
 
 
 if __name__ == "__main__":
     logging.basicConfig(
         level=logging.DEBUG,
+        filemode='w',
         format="%(levelname)s:%(message)s",
         filename="walk_log_4.txt",
     )
 
     root = get_tree(7)
     walk(root)
+    print(restore_tree('walk_log_4.txt'))
