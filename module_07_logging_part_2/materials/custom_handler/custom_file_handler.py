@@ -8,13 +8,10 @@ class CustomFileHandler(logging.Handler):
         self.file_name = file_name
         self.mode = mode
 
-    def emit(self, record: logging.LogRecord) -> None:
+    def emit(self, record: logging.LogRecord) -> None:  # метод подготовки и отправки смс. record - лог записи
         message = self.format(record)
         with open(self.file_name, mode=self.mode) as f:
             f.write(message + '\n')
-
-
-
 
 
 dict_config = {

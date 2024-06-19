@@ -17,9 +17,9 @@ dict_config = {
             "stream": sys.stdout
         },
         "file": {
-            "class": "logging.handlers.TimedRotatingFileHandler",
-            "when": "midnight",
-            "backupCount": 5,
+            "class": "logging.handlers.TimedRotatingFileHandler",  # не копит логи за все время работы, а удаляет устаревшие логи
+            "when": "midnight",  # хотим каждую полночь
+            "backupCount": 5,  # делать 5 логов в день, и держать не более 5 таких файлов
             "formatter": "simple",
             "level": "ERROR",
             "filename": "skillbox.log"

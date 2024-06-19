@@ -1,6 +1,6 @@
 import logging.config
 
-from logging_config import dict_config
+from logging_config import dict_config  # импорт словаря с настройками
 
 logging.config.dictConfig(dict_config)
 
@@ -17,7 +17,6 @@ logging.config.dictConfig(dict_config)
 # console_handler = logging.StreamHandler()
 # console_handler.setFormatter(formatter)
 # module_logger.addHandler(console_handler)
-
 
 
 submodule_logger = logging.getLogger("module_logger.submodule_logger")

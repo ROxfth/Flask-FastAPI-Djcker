@@ -11,8 +11,8 @@ from flask_wtf import FlaskForm
 from wtforms import IntegerField
 from wtforms.validators import InputRequired, Optional
 
-from big_application.workers import *
-from big_application.logger_setup import dict_config
+from module_07_logging_part_2.materials.big_application.workers import *
+from module_07_logging_part_2.materials.big_application.logger_setup import dict_config
 
 
 logging.config.dictConfig(dict_config)

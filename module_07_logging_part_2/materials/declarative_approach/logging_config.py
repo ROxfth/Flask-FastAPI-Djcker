@@ -19,7 +19,12 @@ dict_config = {
             "formatter": "base",
             "filename": "logfile.log",
             "mode": "a"
-        }
+        },
+        # 'FileHandler': {
+        #     "class": "logging.FileHandler",
+        #     "level": "DEBUG",
+        #     "formatter": "base"
+        # }
     },
     "loggers": {
         "module_logger": {

@@ -12,7 +12,7 @@ submodule_logger.setLevel("DEBUG")
 
 
 def main():
-    submodule_logger.debug("Hi there!")
+    submodule_logger.debug("Hi there!", extra={"very": "much"})
 
 
 if __name__ == '__main__':

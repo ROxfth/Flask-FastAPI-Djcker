@@ -11,12 +11,12 @@ submodule_logger = logging.getLogger('module_logger.submodule_logger')
 submodule_logger.setLevel('DEBUG')
 submodule_logger.propagate = True
 
-custom_handler = logging.StreamHandler()
+custom_handler = logging.StreamHandler()  # это вместо logging.basicConfig()
 module_logger.addHandler(custom_handler)
 formatter = logging.Formatter(fmt="%(levelname)s | %(name)s | %(message)s")
 custom_handler.setFormatter(formatter)
 
-file_handler = logging.FileHandler('applog.log', mode='a')
+file_handler = logging.FileHandler('applog.log', mode='w')
 file_handler.setFormatter(formatter)
 module_logger.addHandler(file_handler)
 
@@ -26,10 +26,10 @@ def main():
     print(root_logger.handlers)
 
     print("Submodule logger:")
-    print(submodule_logger.handlers)
+    print(submodule_logger)
 
     print("Module logger:")
-    print(module_logger.handlers)
+    print(module_logger)
 
     submodule_logger.debug("Hi there!")
 
