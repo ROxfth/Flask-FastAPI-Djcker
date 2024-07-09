@@ -1,0 +1,95 @@
+(venv) mrm@mrm:~/develop/python_advanced/module_08_deploy/homework$ ssh newuser@147.45.251.126 -v
+OpenSSH_8.9p1 Ubuntu-3ubuntu0.7, OpenSSL 3.0.2 15 Mar 2022
+debug1: Reading configuration data /home/mrm/.ssh/config
+debug1: /home/mrm/.ssh/config line 1: Applying options for 147.45.251.126
+debug1: Reading configuration data /etc/ssh/ssh_config
+debug1: /etc/ssh/ssh_config line 19: include /etc/ssh/ssh_config.d/*.conf matched no files
+debug1: /etc/ssh/ssh_config line 21: Applying options for *
+debug1: Connecting to 147.45.251.126 [147.45.251.126] port 22.
+debug1: Connection established.
+debug1: identity file /home/mrm/.ssh/creating_user type 0
+debug1: identity file /home/mrm/.ssh/creating_user-cert type -1
+debug1: Local version string SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.7
+debug1: Remote protocol version 2.0, remote software version OpenSSH_8.9p1 Ubuntu-3ubuntu0.10
+debug1: compat_banner: match: OpenSSH_8.9p1 Ubuntu-3ubuntu0.10 pat OpenSSH* compat 0x04000000
+debug1: Authenticating to 147.45.251.126:22 as 'newuser'
+debug1: load_hostkeys: fopen /home/mrm/.ssh/known_hosts2: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts2: No such file or directory
+debug1: SSH2_MSG_KEXINIT sent
+debug1: SSH2_MSG_KEXINIT received
+debug1: kex: algorithm: curve25519-sha256
+debug1: kex: host key algorithm: ssh-ed25519
+debug1: kex: server->client cipher: chacha20-poly1305@openssh.com MAC: <implicit> compression: none
+debug1: kex: client->server cipher: chacha20-poly1305@openssh.com MAC: <implicit> compression: none
+debug1: expecting SSH2_MSG_KEX_ECDH_REPLY
+debug1: SSH2_MSG_KEX_ECDH_REPLY received
+debug1: Server host key: ssh-ed25519 SHA256:2B2ggE0mJW5l+Ww5xyt8yzRWV7bq6IVp3XrcB+LPXuw
+debug1: load_hostkeys: fopen /home/mrm/.ssh/known_hosts2: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts2: No such file or directory
+debug1: Host '147.45.251.126' is known and matches the ED25519 host key.
+debug1: Found key in /home/mrm/.ssh/known_hosts:5
+debug1: ssh_packet_send2_wrapped: resetting send seqnr 3
+debug1: rekey out after 134217728 blocks
+debug1: SSH2_MSG_NEWKEYS sent
+debug1: expecting SSH2_MSG_NEWKEYS
+debug1: ssh_packet_read_poll2: resetting read seqnr 3
+debug1: SSH2_MSG_NEWKEYS received
+debug1: rekey in after 134217728 blocks
+debug1: get_agent_identities: bound agent to hostkey
+debug1: get_agent_identities: agent returned 1 keys
+debug1: Will attempt key: /home/mrm/.ssh/creating_user RSA SHA256:edmB4hwhb9jfbJ4tYRYhVbGZPfXHPdvaGfEmoVwEZVA explicit agent
+debug1: SSH2_MSG_EXT_INFO received
+debug1: kex_input_ext_info: server-sig-algs=<ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com>
+debug1: kex_input_ext_info: publickey-hostbound@openssh.com=<0>
+debug1: SSH2_MSG_SERVICE_ACCEPT received
+debug1: Authentications that can continue: publickey,password
+debug1: Next authentication method: publickey
+debug1: Offering public key: /home/mrm/.ssh/creating_user RSA SHA256:edmB4hwhb9jfbJ4tYRYhVbGZPfXHPdvaGfEmoVwEZVA explicit agent
+debug1: Authentications that can continue: publickey,password
+debug1: Next authentication method: password
+newuser@147.45.251.126's password:
+Authenticated to 147.45.251.126 ([147.45.251.126]:22) using "password".
+debug1: channel 0: new [client-session]
+debug1: Requesting no-more-sessions@openssh.com
+debug1: Entering interactive session.
+debug1: pledge: filesystem
+debug1: client_input_global_request: rtype hostkeys-00@openssh.com want_reply 0
+debug1: client_input_hostkeys: searching /home/mrm/.ssh/known_hosts for 147.45.251.126 / (none)
+debug1: client_input_hostkeys: searching /home/mrm/.ssh/known_hosts2 for 147.45.251.126 / (none)
+debug1: client_input_hostkeys: hostkeys file /home/mrm/.ssh/known_hosts2 does not exist
+debug1: client_input_hostkeys: no new or deprecated keys from server
+debug1: Sending environment.
+debug1: channel 0: setting env LANG = "ru_RU.UTF-8"
+Welcome to Ubuntu 22.04.4 LTS (GNU/Linux 5.15.0-107-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Fri Jul  5 02:21:39 PM MSK 2024
+
+  System load:  0.0                Processes:             95
+  Usage of /:   15.5% of 14.68GB   Users logged in:       0
+  Memory usage: 21%                IPv4 address for eth0: 147.45.251.126
+  Swap usage:   0%                 IPv6 address for eth0: 2a03:6f00:a::11db
+
+ * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+
+Expanded Security Maintenance for Applications is not enabled.
+
+1 update can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+1 updates could not be installed automatically. For more details,
+see /var/log/unattended-upgrades/unattended-upgrades.log
+
+newuser@3163263-ss51068:~$

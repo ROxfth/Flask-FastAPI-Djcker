@@ -1,0 +1,73 @@
+(venv) mrm@mrm:~/develop/python_advanced/module_08_deploy/materials$ ssh -i creating_user newuser@147.45.251.126
+Warning: Identity file creating_user not accessible: No such file or directory.
+newuser@147.45.251.126's password:
+Welcome to Ubuntu 22.04.4 LTS (GNU/Linux 5.15.0-107-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Tue Jul  9 01:57:22 PM MSK 2024
+
+  System load:  0.0                Processes:             97
+  Usage of /:   18.2% of 14.68GB   Users logged in:       0
+  Memory usage: 25%                IPv4 address for eth0: 147.45.251.126
+  Swap usage:   0%                 IPv6 address for eth0: 2a03:6f00:a::11db
+
+ * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+1 updates could not be installed automatically. For more details,
+see /var/log/unattended-upgrades/unattended-upgrades.log
+
+Last login: Tue Jul  9 13:54:39 2024 from 5.227.249.127
+newuser@3163263-ss51068:~$ ls
+new_year_application  venv
+newuser@3163263-ss51068:~$ source venv/bin/activate
+(venv) newuser@3163263-ss51068:~$ flask run -h 147.45.251.126
+Usage: flask run [OPTIONS]
+Try 'flask run --help' for help.
+
+Error: Could not locate a Flask application. Use the 'flask --app' option, 'FLASK_APP' environment variable, or a 'wsgi.py' or 'app.py' file in the current directory.
+(venv) newuser@3163263-ss51068:~$ ls
+new_year_application  venv
+(venv) newuser@3163263-ss51068:~$ cd new_year_application
+(venv) newuser@3163263-ss51068:~/new_year_application$ ls
+app.py  templates
+(venv) newuser@3163263-ss51068:~/new_year_application$ flask run -h 147.45.251.126
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://147.45.251.126:5000
+Press CTRL+C to quit
+5.227.249.127 - - [09/Jul/2024 13:58:39] "GET / HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 13:58:39] "GET /static/css/styles.css HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 13:58:39] "GET /static/js/snowstorm.js HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 13:58:39] "GET /static/js/jquery-1.9.1.min.js HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 13:58:39] "GET /static/js/jquery.countdown.js HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 13:58:39] "GET /static/js/backstretch.js HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 13:58:39] "GET /static/js/global.js HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 13:58:39] "GET /static/images/social-icons.png HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 13:58:39] "GET /static/images/road2.jpg HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 13:58:40] "GET /static/images/favicon-32x32.png HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 14:04:50] "GET /static/css/styles.css HTTP/1.1" 304 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET / HTTP/1.1" 200 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET /static/css/styles.css HTTP/1.1" 304 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET /static/js/snowstorm.js HTTP/1.1" 304 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET /static/js/jquery-1.9.1.min.js HTTP/1.1" 304 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET /static/js/jquery.countdown.js HTTP/1.1" 304 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET /static/js/backstretch.js HTTP/1.1" 304 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET /static/js/global.js HTTP/1.1" 304 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET /static/images/social-icons.png HTTP/1.1" 304 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET /static/images/road2.jpg HTTP/1.1" 304 -
+5.227.249.127 - - [09/Jul/2024 14:05:55] "GET /static/images/favicon-32x32.png HTTP/1.1" 304 -
+

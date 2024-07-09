@@ -1,0 +1,10 @@
+<--""
+   Level WARNING
+   Handler Stream <_io.TextIOWrapper name='<stderr>' mode='w' encoding='utf-8'>
+     Formatter fmt='%(levelname)s:%(name)s:%(message)s' datefmt=None
+   |
+   o<--"app"
+   |   Level DEBUG
+   |
+   o<--"utils"
+       Level DEBUG

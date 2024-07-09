@@ -1,0 +1,24 @@
+Host 147.45.251.126
+User newuser
+
+-----------------Запуск приложения----------------
+
+newuser@3163263-ss51068:~$ source venv/bin/activate
+(venv) newuser@3163263-ss51068:~$ cd new_year_application
+(venv) newuser@3163263-ss51068:~/new_year_application$ flask run -h 147.45.251.126
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://147.45.251.126:5000
+Press CTRL+C to quit
+95.104.139.248 - - [06/Jul/2024 15:13:21] "GET / HTTP/1.1" 200 -
+95.104.139.248 - - [06/Jul/2024 15:13:21] "GET /css/styles.css HTTP/1.1" 200 -
+95.104.139.248 - - [06/Jul/2024 15:13:21] "GET /js/backstretch.js HTTP/1.1" 200 -
+95.104.139.248 - - [06/Jul/2024 15:13:21] "GET /js/jquery-1.9.1.min.js HTTP/1.1" 200 -
+95.104.139.248 - - [06/Jul/2024 15:13:21] "GET /js/jquery.countdown.js HTTP/1.1" 200 -
+95.104.139.248 - - [06/Jul/2024 15:13:21] "GET /js/global.js HTTP/1.1" 200 -
+95.104.139.248 - - [06/Jul/2024 15:13:21] "GET /images/social-icons.png HTTP/1.1" 200 -
+95.104.139.248 - - [06/Jul/2024 15:13:21] "GET /images/road2.jpg HTTP/1.1" 200 -
+95.104.139.248 - - [06/Jul/2024 15:13:21] "GET /images/favicon-32x32.png HTTP/1.1" 200 -
+^C(venv) newuser@3163263-ss51068:~/new_year_application$
+logout
+Connection to 147.45.251.126 closed.

@@ -1,0 +1,333 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0 166328 11700 ?        Ss   11:33   0:01 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    11:33   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   11:33   0:00 [rcu_gp]
+root           4  0.0  0.0      0     0 ?        I<   11:33   0:00 [rcu_par_gp]
+root           5  0.0  0.0      0     0 ?        I<   11:33   0:00 [slub_flushwq]
+root           6  0.0  0.0      0     0 ?        I<   11:33   0:00 [netns]
+root           8  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/0:0H-events_highpri]
+root          10  0.0  0.0      0     0 ?        I<   11:33   0:00 [mm_percpu_wq]
+root          11  0.0  0.0      0     0 ?        S    11:33   0:00 [rcu_tasks_rude_]
+root          12  0.0  0.0      0     0 ?        S    11:33   0:00 [rcu_tasks_trace]
+root          13  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/0]
+root          14  0.0  0.0      0     0 ?        I    11:33   0:01 [rcu_sched]
+root          15  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/0]
+root          16  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/0]
+root          17  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/0:1-events]
+root          18  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/0]
+root          19  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/1]
+root          20  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/1]
+root          21  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/1]
+root          22  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/1]
+root          24  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/1:0H-events_highpri]
+root          25  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/2]
+root          26  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/2]
+root          27  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/2]
+root          28  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/2]
+root          30  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/2:0H-events_highpri]
+root          31  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/3]
+root          32  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/3]
+root          33  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/3]
+root          34  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/3]
+root          36  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/3:0H-events_highpri]
+root          37  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/4]
+root          38  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/4]
+root          39  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/4]
+root          40  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/4]
+root          42  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/4:0H-events_highpri]
+root          43  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/5]
+root          44  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/5]
+root          45  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/5]
+root          46  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/5]
+root          48  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/5:0H-events_highpri]
+root          49  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/6]
+root          50  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/6]
+root          51  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/6]
+root          52  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/6]
+root          54  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/6:0H-events_highpri]
+root          55  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/7]
+root          56  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/7]
+root          57  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/7]
+root          58  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/7]
+root          60  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/7:0H-kblockd]
+root          61  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/8]
+root          62  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/8]
+root          63  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/8]
+root          64  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/8]
+root          66  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/8:0H-kblockd]
+root          67  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/9]
+root          68  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/9]
+root          69  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/9]
+root          70  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/9]
+root          72  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/9:0H-kblockd]
+root          73  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/10]
+root          74  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/10]
+root          75  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/10]
+root          76  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/10]
+root          77  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/10:0-events]
+root          78  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/10:0H-events_highpri]
+root          79  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/11]
+root          80  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/11]
+root          81  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/11]
+root          82  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/11]
+root          84  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/11:0H-kblockd]
+root          85  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/12]
+root          86  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/12]
+root          87  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/12]
+root          88  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/12]
+root          90  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/12:0H-events_highpri]
+root          91  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/13]
+root          92  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/13]
+root          93  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/13]
+root          94  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/13]
+root          96  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/13:0H-events_highpri]
+root          97  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/14]
+root          98  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/14]
+root          99  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/14]
+root         100  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/14]
+root         101  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/14:0-mm_percpu_wq]
+root         102  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/14:0H-events_highpri]
+root         103  0.0  0.0      0     0 ?        S    11:33   0:00 [cpuhp/15]
+root         104  0.0  0.0      0     0 ?        S    11:33   0:00 [idle_inject/15]
+root         105  0.0  0.0      0     0 ?        S    11:33   0:00 [migration/15]
+root         106  0.0  0.0      0     0 ?        S    11:33   0:00 [ksoftirqd/15]
+root         108  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/15:0H-events_highpri]
+root         109  0.0  0.0      0     0 ?        S    11:33   0:00 [kdevtmpfs]
+root         110  0.0  0.0      0     0 ?        I<   11:33   0:00 [inet_frag_wq]
+root         111  0.0  0.0      0     0 ?        S    11:33   0:00 [kauditd]
+root         112  0.0  0.0      0     0 ?        S    11:33   0:00 [khungtaskd]
+root         113  0.0  0.0      0     0 ?        S    11:33   0:00 [oom_reaper]
+root         114  0.0  0.0      0     0 ?        I<   11:33   0:00 [writeback]
+root         115  0.0  0.0      0     0 ?        S    11:33   0:00 [kcompactd0]
+root         116  0.0  0.0      0     0 ?        SN   11:33   0:00 [ksmd]
+root         117  0.0  0.0      0     0 ?        SN   11:33   0:00 [khugepaged]
+root         164  0.0  0.0      0     0 ?        I<   11:33   0:00 [kintegrityd]
+root         165  0.0  0.0      0     0 ?        I<   11:33   0:00 [kblockd]
+root         166  0.0  0.0      0     0 ?        I<   11:33   0:00 [blkcg_punt_bio]
+root         167  0.0  0.0      0     0 ?        I<   11:33   0:00 [tpm_dev_wq]
+root         168  0.0  0.0      0     0 ?        I<   11:33   0:00 [ata_sff]
+root         169  0.0  0.0      0     0 ?        I<   11:33   0:00 [md]
+root         170  0.0  0.0      0     0 ?        I<   11:33   0:00 [edac-poller]
+root         171  0.0  0.0      0     0 ?        I<   11:33   0:00 [devfreq_wq]
+root         172  0.0  0.0      0     0 ?        S    11:33   0:00 [watchdogd]
+root         175  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/0:1H-kblockd]
+root         177  0.0  0.0      0     0 ?        S    11:33   0:00 [kswapd0]
+root         178  0.0  0.0      0     0 ?        S    11:33   0:00 [ecryptfs-kthrea]
+root         179  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/1:1-events]
+root         181  0.0  0.0      0     0 ?        I<   11:33   0:00 [kthrotld]
+root         182  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/2:1-events]
+root         183  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/4:1-mm_percpu_wq]
+root         184  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/5:1-mm_percpu_wq]
+root         185  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/6:1-events]
+root         186  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/7:1-events]
+root         187  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/8:1-mm_percpu_wq]
+root         188  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/9:1-cgroup_destroy]
+root         189  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/10:1-events]
+root         190  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/11:1-mm_percpu_wq]
+root         191  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/12:1-events]
+root         192  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/13:1-mm_percpu_wq]
+root         193  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/15:1-cgroup_destroy]
+root         194  0.0  0.0      0     0 ?        I<   11:33   0:00 [acpi_thermal_pm]
+root         196  0.0  0.0      0     0 ?        I<   11:33   0:00 [vfio-irqfd-clea]
+root         197  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/0:2-events_freezable]
+root         198  0.0  0.0      0     0 ?        I<   11:33   0:00 [mld]
+root         199  0.0  0.0      0     0 ?        I<   11:33   0:00 [ipv6_addrconf]
+root         213  0.0  0.0      0     0 ?        I<   11:33   0:00 [kstrp]
+root         214  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/8:2-cgroup_destroy]
+root         217  0.0  0.0      0     0 ?        I<   11:33   0:00 [zswap-shrink]
+root         218  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/u33:0]
+root         225  0.0  0.0      0     0 ?        I<   11:33   0:00 [charger_manager]
+root         249  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/1:1H-kblockd]
+root         261  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/14:1H-kblockd]
+root         270  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/2:2-events]
+root         271  0.0  0.0      0     0 ?        I<   11:33   0:00 [nvme-wq]
+root         272  0.0  0.0      0     0 ?        I<   11:33   0:00 [nvme-reset-wq]
+root         273  0.0  0.0      0     0 ?        I<   11:33   0:00 [nvme-delete-wq]
+root         278  0.0  0.0      0     0 ?        I<   11:33   0:00 [cryptd]
+root         321  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/3:2-events]
+root         322  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/4:1H-kblockd]
+root         323  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/3:1H-events_highpri]
+root         324  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/15:1H-kblockd]
+root         325  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/10:1H-kblockd]
+root         326  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/12:1H-kblockd]
+root         327  0.0  0.0      0     0 ?        S    11:33   0:00 [scsi_eh_0]
+root         328  0.0  0.0      0     0 ?        I<   11:33   0:00 [scsi_tmf_0]
+root         329  0.0  0.0      0     0 ?        S    11:33   0:00 [scsi_eh_1]
+root         330  0.0  0.0      0     0 ?        I<   11:33   0:00 [scsi_tmf_1]
+root         331  0.0  0.0      0     0 ?        S    11:33   0:00 [scsi_eh_2]
+root         332  0.0  0.0      0     0 ?        I<   11:33   0:00 [scsi_tmf_2]
+root         333  0.0  0.0      0     0 ?        S    11:33   0:00 [scsi_eh_3]
+root         334  0.0  0.0      0     0 ?        I<   11:33   0:00 [scsi_tmf_3]
+root         335  0.0  0.0      0     0 ?        S    11:33   0:00 [scsi_eh_4]
+root         336  0.0  0.0      0     0 ?        I<   11:33   0:00 [scsi_tmf_4]
+root         337  0.0  0.0      0     0 ?        S    11:33   0:00 [scsi_eh_5]
+root         338  0.0  0.0      0     0 ?        I<   11:33   0:00 [scsi_tmf_5]
+root         346  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/8:1H-events_highpri]
+root         347  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/11:1H-kblockd]
+root         348  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/9:1H-kblockd]
+root         349  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/13:2-events]
+root         363  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/6:1H-kblockd]
+root         364  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/5:1H-kblockd]
+root         374  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/13:1H-kblockd]
+root         376  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/2:1H-kblockd]
+root         377  0.0  0.0      0     0 ?        I<   11:33   0:00 [nvkm-disp]
+root         378  0.0  0.0      0     0 ?        S    11:33   0:00 [card0-crtc0]
+root         379  0.0  0.0      0     0 ?        S    11:33   0:00 [card0-crtc1]
+root         380  0.0  0.0      0     0 ?        S    11:33   0:00 [card0-crtc2]
+root         381  0.0  0.0      0     0 ?        S    11:33   0:00 [card0-crtc3]
+root         384  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/7:2-events]
+root         421  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/6:2-events]
+root         444  0.0  0.0      0     0 ?        S    11:33   0:00 [jbd2/sdb2-8]
+root         445  0.0  0.0      0     0 ?        I<   11:33   0:00 [ext4-rsv-conver]
+root         495  0.0  0.1  47956 17204 ?        S<s  11:33   0:00 /lib/systemd/systemd-journald
+root         527  0.0  0.0  26456  6904 ?        Ss   11:33   0:00 /lib/systemd/systemd-udevd
+root         534  0.0  0.0      0     0 ?        I<   11:33   0:00 [kworker/7:1H-kblockd]
+root         782  0.0  0.0      0     0 ?        S<   11:33   0:00 [spl_system_task]
+root         783  0.0  0.0      0     0 ?        S<   11:33   0:00 [spl_delay_taskq]
+root         784  0.0  0.0      0     0 ?        S<   11:33   0:00 [spl_dynamic_tas]
+root         785  0.0  0.0      0     0 ?        S<   11:33   0:00 [spl_kmem_cache]
+root         787  0.0  0.0      0     0 ?        S<   11:33   0:00 [zvol]
+root         788  0.0  0.0      0     0 ?        S    11:33   0:00 [arc_prune]
+root         789  0.0  0.0      0     0 ?        S    11:33   0:00 [arc_evict]
+root         790  0.0  0.0      0     0 ?        SN   11:33   0:00 [arc_reap]
+root         791  0.0  0.0      0     0 ?        S    11:33   0:00 [dbu_evict]
+root         792  0.0  0.0      0     0 ?        SN   11:33   0:00 [dbuf_evict]
+root         793  0.0  0.0      0     0 ?        SN   11:33   0:00 [z_vdev_file]
+root         794  0.0  0.0      0     0 ?        S    11:33   0:00 [l2arc_feed]
+systemd+     839  0.0  0.0  25800 14056 ?        Ss   11:33   0:00 /lib/systemd/systemd-resolved
+systemd+     840  0.0  0.0  89516  6740 ?        Ssl  11:33   0:00 /lib/systemd/systemd-timesyncd
+root         894  0.0  0.0 240392  8224 ?        Ssl  11:33   0:00 /usr/libexec/accounts-daemon
+root         895  0.0  0.0   2816  1232 ?        Ss   11:33   0:00 /usr/sbin/acpid
+avahi        898  0.0  0.0   7632  3644 ?        Ss   11:33   0:00 avahi-daemon: running [mrm.local]
+root         900  0.0  0.0   9504  2940 ?        Ss   11:33   0:00 /usr/sbin/cron -f -P
+message+     901  0.0  0.0   9900  5824 ?        Ss   11:33   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         902  0.0  0.1 335820 19436 ?        Ssl  11:33   0:00 /usr/sbin/NetworkManager --no-daemon
+root         908  0.0  0.0  82784  3880 ?        Ssl  11:33   0:00 /usr/sbin/irqbalance --foreground
+root         911  0.0  0.1  41008 21612 ?        Ss   11:33   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         912  0.0  0.0 236976  9856 ?        Ssl  11:33   0:00 /usr/libexec/polkitd --no-debug
+syslog       913  0.0  0.0 222404  5780 ?        Ssl  11:33   0:00 /usr/sbin/rsyslogd -n -iNONE
+root         916  0.0  0.0  48224  7888 ?        Ss   11:33   0:00 /lib/systemd/systemd-logind
+root         924  0.0  0.0 393228 14036 ?        Ssl  11:33   0:00 /usr/libexec/udisks2/udisksd
+root         927  0.0  0.0  16500  5568 ?        Ss   11:33   0:00 /sbin/wpa_supplicant -u -s -O /run/wpa_supplicant
+root         934  0.0  0.0 101284  5432 ?        Ssl  11:33   0:00 /usr/sbin/zed -F
+avahi        939  0.0  0.0   7444   336 ?        S    11:33   0:00 avahi-daemon: chroot helper
+root         997  0.0  0.0  72624 13528 ?        Ss   11:33   0:00 /usr/sbin/cupsd -l
+root        1001  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/11:2-events]
+root        1003  0.0  0.0 317960 12440 ?        Ssl  11:33   0:00 /usr/sbin/ModemManager
+root        1043  0.0  0.0      0     0 ?        I    11:33   0:00 [kworker/5:2-events]
+root        1053  0.0  0.0 172632 11052 ?        Ssl  11:33   0:00 /usr/sbin/cups-browsed
+kernoops    1066  0.0  0.0  13088   456 ?        Ss   11:33   0:00 /usr/sbin/kerneloops --test
+kernoops    1074  0.0  0.0  13088  2476 ?        Ss   11:33   0:00 /usr/sbin/kerneloops
+root        1150  0.0  0.0 306744  7460 ?        Ssl  11:33   0:00 /usr/sbin/lightdm
+root        1161  2.1  0.6 475212 104740 tty7    Rsl+ 11:33   1:24 /usr/lib/xorg/Xorg -core :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root        1163  0.0  0.0   8784  1124 tty1     Ss+  11:33   0:00 /sbin/agetty -o -p -- \u --noclear tty1 linux
+root        1200  0.0  0.0 164560  9404 ?        Sl   11:34   0:00 lightdm --session-child 12 15
+mrm         1205  0.0  0.0  17364  9968 ?        Ss   11:34   0:00 /lib/systemd/systemd --user
+mrm         1206  0.0  0.0 171456  3996 ?        S    11:34   0:00 (sd-pam)
+mrm         1213  0.0  0.0  39296  6076 ?        S<sl 11:34   0:00 /usr/bin/pipewire
+mrm         1214  0.0  0.1 1500160 31168 ?       S<sl 11:34   0:00 /usr/bin/pulseaudio --daemonize=no --log-target=journal
+mrm         1215  0.0  0.4 603492 79004 ?        Ssl  11:34   0:00 cinnamon-session --session cinnamon
+rtkit       1222  0.0  0.0 154004  1568 ?        SNsl 11:34   0:00 /usr/libexec/rtkit-daemon
+mrm         1233  0.0  0.0   9288  5532 ?        Ss   11:34   0:00 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+mrm         1421  0.0  0.0 240908  8488 ?        Ssl  11:34   0:00 /usr/libexec/gvfsd
+mrm         1426  0.0  0.0 380892  6296 ?        Sl   11:34   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+mrm         1432  0.0  0.0 309848  7900 ?        Ssl  11:34   0:00 /usr/libexec/at-spi-bus-launcher
+mrm         1439  0.0  0.0   8564  4516 ?        S    11:34   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus_0
+mrm         1442  0.0  0.0 162752  8004 ?        Sl   11:34   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+mrm         1451  0.0  0.0 315096  8364 ?        SLl  11:34   0:00 /usr/bin/gnome-keyring-daemon --start --components=secrets
+mrm         1460  0.0  0.1 303428 26760 ?        Sl   11:34   0:00 csd-xsettings
+mrm         1462  0.0  0.1 527136 32200 ?        Sl   11:34   0:00 csd-power
+mrm         1468  0.0  0.1 227888 24800 ?        Sl   11:34   0:00 csd-clipboard
+mrm         1469  0.0  0.1 715616 27648 ?        Sl   11:34   0:00 csd-media-keys
+mrm         1470  0.0  0.1 302024 24832 ?        Sl   11:34   0:00 csd-housekeeping
+mrm         1471  0.0  0.1 302196 26132 ?        Sl   11:34   0:00 csd-keyboard
+mrm         1472  0.0  0.1 376036 25912 ?        Sl   11:34   0:00 csd-automount
+mrm         1473  0.0  0.1 302012 24960 ?        Sl   11:34   0:00 csd-a11y-settings
+mrm         1474  0.0  0.1 302316 25592 ?        Sl   11:34   0:00 csd-wacom
+mrm         1475  0.0  0.1 451252 26484 ?        Sl   11:34   0:00 csd-color
+mrm         1480  0.0  0.1 310392 28848 ?        Sl   11:34   0:00 csd-print-notifications
+mrm         1484  0.0  0.2 368752 34816 ?        Sl   11:34   0:00 csd-background
+mrm         1488  0.0  0.1 301644 25132 ?        Sl   11:34   0:00 csd-screensaver-proxy
+root        1527  0.0  0.0 242532  9036 ?        Ssl  11:34   0:00 /usr/libexec/upowerd
+mrm         1529  0.0  0.0 156968  5964 ?        Ssl  11:34   0:00 /usr/libexec/dconf-service
+mrm         1530  0.0  0.0 316468  9436 ?        Ssl  11:34   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+mrm         1541  0.0  0.0 237780  6728 ?        Ssl  11:34   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+mrm         1548  0.0  0.0 236692  6484 ?        Ssl  11:34   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+mrm         1552  0.0  0.0 236896  6760 ?        Ssl  11:34   0:00 /usr/libexec/gvfs-goa-volume-monitor
+mrm         1556  0.0  0.2 578860 40268 ?        Sl   11:34   0:00 /usr/libexec/goa-daemon
+colord      1561  0.0  0.0 245844 13480 ?        Ssl  11:34   0:00 /usr/libexec/colord
+mrm         1574  0.0  0.0 342600 13844 ?        Sl   11:34   0:00 /usr/libexec/csd-printer
+mrm         1583  0.0  0.0 338816 15108 ?        Sl   11:34   0:00 /usr/libexec/goa-identity-service
+mrm         1587  0.0  0.0 315472  8176 ?        Ssl  11:34   0:00 /usr/libexec/gvfs-afc-volume-monitor
+mrm         1599  0.0  0.2 465776 40584 ?        Sl   11:34   0:00 cinnamon-launcher
+mrm         1608  0.9  1.1 4662064 188544 ?      Sl   11:34   0:37 cinnamon --replace
+mrm         1634  0.0  0.1 301916 24968 ?        Sl   11:34   0:00 /usr/libexec/xapps/sn-watcher/xapp-sn-watcher
+mrm         1649  0.0  0.1 227712 24204 ?        Sl   11:34   0:00 /usr/lib/policykit-1-gnome/polkit-gnome-authentication-agent-1
+mrm         1651  0.0  0.4 650032 72112 ?        Sl   11:34   0:01 nemo-desktop
+mrm         1652  0.0  0.0 237328  6776 ?        Sl   11:34   0:00 /usr/libexec/geoclue-2.0/demos/agent
+mrm         1656  0.0  0.2 622108 47056 ?        Sl   11:34   0:00 nm-applet
+mrm         1658  0.0  0.4 742512 66656 ?        Sl   11:34   0:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
+mrm         1659  0.0  0.2 315004 35876 ?        Sl   11:34   0:00 cinnamon-killer-daemon
+mrm         1666  0.0  0.3 409224 52996 ?        Sl   11:34   0:00 /usr/bin/python3 /usr/bin/blueman-applet
+mrm         1698  0.0  0.1 1007308 26312 ?       Ssl  11:34   0:00 /usr/libexec/evolution-source-registry
+mrm         1721  0.0  0.1 841108 31096 ?        Ssl  11:34   0:00 /usr/libexec/evolution-calendar-factory
+mrm         1732  0.0  0.0  46960  7048 ?        Ss   11:34   0:00 /usr/lib/bluetooth/obexd
+mrm         1745  0.0  0.1 672892 29060 ?        Ssl  11:34   0:00 /usr/libexec/evolution-addressbook-factory
+mrm         1776  0.0  0.0 315180  8576 ?        Sl   11:34   0:00 /usr/libexec/gvfsd-trash --spawner :1.8 /org/gtk/gvfs/exec_spaw/0
+mrm         1808  0.0  0.0 163300  6820 ?        Ssl  11:34   0:00 /usr/libexec/gvfsd-metadata
+root        1820  0.0  0.0      0     0 ?        I    11:34   0:00 [kworker/9:2-events]
+mrm         1834  0.0  0.0   2892   948 ?        S    11:34   0:00 sh -c /usr/lib/x86_64-linux-gnu/libproxy/0.4.17/pxgsettings org.gnome.system.proxy org.gnome.system.proxy.http org.gnome.system.proxy.https org.gnome.system.proxy.ftp org.gnome.system.proxy.socks
+mrm         1835  0.0  0.0 233280  6620 ?        Sl   11:34   0:00 /usr/lib/x86_64-linux-gnu/libproxy/0.4.17/pxgsettings org.gnome.system.proxy org.gnome.system.proxy.http org.gnome.system.proxy.https org.gnome.system.proxy.ftp org.gnome.system.proxy.socks
+mrm         1866  0.0  0.5 749352 90276 ?        Sl   11:34   0:00 mintUpdate
+mrm         1927  0.0  0.2  60280 33636 ?        S    11:34   0:00 /usr/bin/python3 /usr/share/system-config-printer/applet.py
+mrm         1932  0.6  0.3 407192 50288 ?        Sl   11:34   0:26 mintreport-tray
+root        1941  0.0  0.0      0     0 ?        I    11:35   0:00 [kworker/12:2-events]
+root        2147  0.0  0.0      0     0 ?        I    11:41   0:00 [kworker/14:2-events]
+root        2675  0.0  0.1 298652 21052 ?        Ssl  11:44   0:00 /usr/libexec/packagekitd
+root        2779  0.0  0.0      0     0 ?        I    11:45   0:00 [kworker/1:3-events]
+root        2780  0.0  0.0      0     0 ?        I    11:45   0:00 [kworker/15:0-mm_percpu_wq]
+root        2815  0.3  0.0      0     0 ?        I    11:53   0:08 [kworker/u32:1-events_unbound]
+mrm         2856  2.4  1.7 34283448 284480 ?     SLl  12:26   0:19 /opt/yandex/browser/yandex_browser
+mrm         2862  0.0  0.0   8520  1108 ?        S    12:26   0:00 cat
+mrm         2863  0.0  0.0   8520  1000 ?        S    12:26   0:00 cat
+mrm         2865  0.0  0.0 33577048 3200 ?       Sl   12:26   0:00 /opt/yandex/browser/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --database=/home/mrm/.config/yandex-browser/Crash Reports --metrics-dir=/home/mrm/.config/yandex-browser --url=https://crash-reports.browser.yandex.net/submit --annotation=channel=stable --annotation=lsb-release=Linux Mint 21.1 --annotation=plat=Linux --annotation=prod=Yandex_Linux --annotation=ver=23.11.1.714 --initial-client-fd=5 --shared-client-connection
+mrm         2867  0.0  0.0 33567812 3216 ?       Sl   12:26   0:00 /opt/yandex/browser/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/mrm/.config/yandex-browser/Crash Reports --url=https://crash-reports.browser.yandex.net/submit --annotation=channel=stable --annotation=lsb-release=Linux Mint 21.1 --annotation=plat=Linux --annotation=prod=Yandex_Linux --annotation=ver=23.11.1.714 --initial-client-fd=4 --shared-client-connection
+mrm         2873  0.0  0.4 33932712 65760 ?      S    12:26   0:00 /opt/yandex/browser/yandex_browser --type=zygote --no-zygote-sandbox --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --change-stack-guard-on-fork=enable
+mrm         2874  0.0  0.4 33936772 66076 ?      S    12:26   0:00 /opt/yandex/browser/yandex_browser --type=zygote --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --change-stack-guard-on-fork=enable
+mrm         2876  0.0  0.1 33936924 16716 ?      S    12:26   0:00 /opt/yandex/browser/yandex_browser --type=zygote --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --change-stack-guard-on-fork=enable
+mrm         2897  0.0  0.0 403164 13792 ?        Ssl  12:26   0:00 /usr/libexec/xdg-desktop-portal
+mrm         2899  0.3  1.2 34468876 202588 ?     Sl   12:26   0:02 /opt/yandex/browser/yandex_browser --type=gpu-process --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --change-stack-guard-on-fork=enable --gpu-preferences=WAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAABgAAAAAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         2907  0.0  0.0 538332  7540 ?        Ssl  12:26   0:00 /usr/libexec/xdg-document-portal
+mrm         2908  0.9  0.7 33983248 123292 ?     Sl   12:26   0:07 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --change-stack-guard-on-fork=enable --process-name=Network Service --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         2911  0.0  0.0 236332  5468 ?        Ssl  12:26   0:00 /usr/libexec/xdg-permission-store
+root        2918  0.0  0.0   2796   992 ?        Ss   12:26   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+mrm         2923  0.0  0.1 376452 25708 ?        Ssl  12:26   0:00 /usr/libexec/xdg-desktop-portal-gtk
+mrm         2940  0.0  0.0   2892   964 ?        S    12:26   0:00 sh -c /usr/lib/x86_64-linux-gnu/libproxy/0.4.17/pxgsettings org.gnome.system.proxy org.gnome.system.proxy.http org.gnome.system.proxy.https org.gnome.system.proxy.ftp org.gnome.system.proxy.socks
+mrm         2941  0.0  0.0 233280  6756 ?        Sl   12:26   0:00 /usr/lib/x86_64-linux-gnu/libproxy/0.4.17/pxgsettings org.gnome.system.proxy org.gnome.system.proxy.http org.gnome.system.proxy.https org.gnome.system.proxy.ftp org.gnome.system.proxy.socks
+mrm         2946  0.0  0.3 33988420 50880 ?      Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=utility --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --change-stack-guard-on-fork=enable --process-name=Storage Service --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         2970  0.0  0.6 1186942792 109856 ?   Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --extension-process --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --first-renderer-process --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3180141759 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         2981  0.3  0.8 1187042980 133492 ?   Sl   12:26   0:02 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --extension-process --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3180240303 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         2991  0.0  0.6 1186932520 98628 ?    Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --extension-process --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=7 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3180273968 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         2997  0.2  0.6 1189103560 104716 ?   Sl   12:26   0:01 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --extension-process --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=9 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3180281968 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3013  0.0  0.5 1186932520 92180 ?    Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --extension-process --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=8 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3180304848 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3051  0.0  0.7 1187052144 125036 ?   Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --ya-custo-process --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=25 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3180532473 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3058  0.1  0.8 1187024140 144320 ?   Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --ya-custo-process --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=26 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3180535746 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3087  0.7  1.1 1187086068 189572 ?   Sl   12:26   0:06 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=17 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3180600855 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3372  1.5  1.5 1187046776 256248 ?   Sl   12:26   0:12 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=18 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3185087691 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3382  0.5  1.1 1187068176 182928 ?   Sl   12:26   0:04 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=19 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3185582646 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3393  0.0  0.7 1186999376 117944 ?   Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=35 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3185733083 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3404  0.3  1.0 1187043988 165656 ?   Sl   12:26   0:02 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=20 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3186150132 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3433  0.4  1.0 1187045352 177176 ?   Sl   12:26   0:04 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=21 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3186620232 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3472  0.2  0.9 1187043372 152216 ?   Sl   12:26   0:02 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=22 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3187155449 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3511  0.0  0.8 1187001028 131044 ?   Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=23 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3187694862 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3524  0.0  0.5 34186584 83628 ?      Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=audio.mojom.AudioService --lang=ru --service-sandbox-type=none --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --change-stack-guard-on-fork=enable --process-name=Audio Service --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3558  0.0  0.4 1186932516 70628 ?    Sl   12:26   0:00 /opt/yandex/browser/yandex_browser --type=renderer --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=42 --time-ticks-at-unix-epoch=-1706081623702844 --launch-time-ticks=3193074683 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+mrm         3569 41.4 13.8 14988432 2262276 ?    Sl   12:26   5:28 /opt/pycharm-2023.3.2/jbr/bin/java -classpath /opt/pycharm-2023.3.2/lib/platform-loader.jar:/opt/pycharm-2023.3.2/lib/util-8.jar:/opt/pycharm-2023.3.2/lib/util.jar:/opt/pycharm-2023.3.2/lib/app-client.jar:/opt/pycharm-2023.3.2/lib/util_rt.jar:/opt/pycharm-2023.3.2/lib/product.jar:/opt/pycharm-2023.3.2/lib/product-client.jar:/opt/pycharm-2023.3.2/lib/app.jar:/opt/pycharm-2023.3.2/lib/lib-client.jar:/opt/pycharm-2023.3.2/lib/modules.jar:/opt/pycharm-2023.3.2/lib/lib.jar:/opt/pycharm-2023.3.2/lib/stats.jar:/opt/pycharm-2023.3.2/lib/jps-model.jar:/opt/pycharm-2023.3.2/lib/external-system-rt.jar:/opt/pycharm-2023.3.2/lib/rd.jar:/opt/pycharm-2023.3.2/lib/protobuf.jar:/opt/pycharm-2023.3.2/lib/bouncy-castle.jar:/opt/pycharm-2023.3.2/lib/forms_rt.jar:/opt/pycharm-2023.3.2/lib/intellij-test-discovery.jar:/opt/pycharm-2023.3.2/lib/annotations.jar:/opt/pycharm-2023.3.2/lib/groovy.jar:/opt/pycharm-2023.3.2/lib/externalProcess-rt.jar:/opt/pycharm-2023.3.2/lib/async-profiler.jar:/opt/pycharm-2023.3.2/lib/byte-buddy-agent.jar:/opt/pycharm-2023.3.2/lib/error-prone-annotations.jar:/opt/pycharm-2023.3.2/lib/grpc.jar:/opt/pycharm-2023.3.2/lib/intellij-coverage-agent-1.0.738.jar:/opt/pycharm-2023.3.2/lib/jsch-agent.jar:/opt/pycharm-2023.3.2/lib/junit4.jar -XX:ErrorFile=/home/mrm/java_error_in_pycharm_%p.log -XX:HeapDumpPath=/home/mrm/java_error_in_pycharm_.hprof -Xms256m -Xmx2048m -XX:ReservedCodeCacheSize=512m -XX:+UseG1GC -XX:SoftRefLRUPolicyMSPerMB=50 -XX:CICompilerCount=2 -XX:+HeapDumpOnOutOfMemoryError -XX:-OmitStackTraceInFastThrow -XX:+IgnoreUnrecognizedVMOptions -XX:CompileCommand=exclude,com/intellij/openapi/vfs/impl/FilePartNodeRoot,trieDescend -ea -Dsun.io.useCanonCaches=false -Dsun.java2d.metal=true -Djbr.catch.SIGABRT=true -Djdk.http.auth.tunneling.disabledSchemes="" -Djdk.attach.allowAttachSelf=true -Djdk.module.illegalAccess.silent=true -Dkotlinx.coroutines.debug=off -Dsun.tools.attach.tmp.only=true -Dawt.lock.fair=true -Xmx2048m -Djb.vmOptionsFile=/home/mrm/.config/JetBrains/PyCharm2023.3/pycharm64.vmoptions -Djava.system.class.loader=com.intellij.util.lang.PathClassLoader -Didea.vendor.name=JetBrains -Didea.paths.selector=PyCharm2023.3 -Djna.boot.library.path=/opt/pycharm-2023.3.2/lib/jna/amd64 -Dpty4j.preferred.native.folder=/opt/pycharm-2023.3.2/lib/pty4j -Djna.nosys=true -Djna.noclasspath=true -Dintellij.platform.runtime.repository.path=/opt/pycharm-2023.3.2/modules/module-descriptors.jar -Didea.platform.prefix=Python -Dsplash=true -Daether.connector.resumeDownloads=false --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.ref=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED --add-opens=java.base/jdk.internal.vm=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.fs=ALL-UNNAMED --add-opens=java.base/sun.security.ssl=ALL-UNNAMED --add-opens=java.base/sun.security.util=ALL-UNNAMED --add-opens=java.base/sun.net.dns=ALL-UNNAMED --add-opens=java.desktop/com.sun.java.swing.plaf.gtk=ALL-UNNAMED --add-opens=java.desktop/java.awt=ALL-UNNAMED --add-opens=java.desktop/java.awt.dnd.peer=ALL-UNNAMED --add-opens=java.desktop/java.awt.event=ALL-UNNAMED --add-opens=java.desktop/java.awt.image=ALL-UNNAMED --add-opens=java.desktop/java.awt.peer=ALL-UNNAMED --add-opens=java.desktop/java.awt.font=ALL-UNNAMED --add-opens=java.desktop/javax.swing=ALL-UNNAMED --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED --add-opens=java.desktop/javax.swing.text.html=ALL-UNNAMED --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED --add-opens=java.desktop/sun.awt.datatransfer=ALL-UNNAMED --add-opens=java.desktop/sun.awt.image=ALL-UNNAMED --add-opens=java.desktop/sun.awt=ALL-UNNAMED --add-opens=java.desktop/sun.font=ALL-UNNAMED --add-opens=java.desktop/sun.java2d=ALL-UNNAMED --add-opens=java.desktop/sun.swing=ALL-UNNAMED --add-opens=java.desktop/com.sun.java.swing=ALL-UNNAMED --add-opens=jdk.attach/sun.tools.attach=ALL-UNNAMED --add-opens=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-opens=jdk.internal.jvmstat/sun.jvmstat.monitor=ALL-UNNAMED --add-opens=jdk.jdi/com.sun.tools.jdi=ALL-UNNAMED com.intellij.idea.Main
+root        3618  0.0  0.0      0     0 ?        I    12:26   0:00 [kworker/3:0-mm_percpu_wq]
+mrm         3736  0.0  0.0   4172  2076 ?        S    12:27   0:00 /opt/pycharm-2023.3.2/bin/fsnotifier
+mrm         4040  0.0  0.0  12252  6476 pts/0    Ss   12:28   0:00 /bin/bash --rcfile /opt/pycharm-2023.3.2/plugins/terminal/shell-integrations/bash/bash-integration.bash -i
+mrm         4120  0.0  0.5 33987012 95488 ?      Sl   12:28   0:00 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=autofill.mojom.TflPredictionsService --lang=ru --service-sandbox-type=utility --user-id=703aa498-2c23-4d58-ad14-79908e22ac1f --brand-id=yandex --crashpad-handler-pid=2865 --enable-crash-reporter=23932342-7b7a-4a30-a340-571dc3d30371,stable --change-stack-guard-on-fork=enable --process-name=Autofill Tfl Predictions --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3157086486243025445,516901355550900329,262144
+root        4160  0.2  0.0      0     0 ?        I    12:30   0:01 [kworker/u32:0-events_power_efficient]
+root        4276  0.0  0.0      0     0 ?        I    12:34   0:00 [kworker/4:0-events]
+root        4277  0.5  0.0      0     0 ?        D    12:35   0:01 [kworker/u32:4+events_unbound]
+mrm         4290  0.0  0.0  12712  3468 pts/0    R+   12:40   0:00 ps aux

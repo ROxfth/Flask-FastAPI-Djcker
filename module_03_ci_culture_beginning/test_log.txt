@@ -1,0 +1,2 @@
+materials.models.tests.test_tearDownClass.PerformanceTest.test_million_appends 0.09890719599980002
+materials.models.tests.test_tearDownClass.PerformanceTest.test_sum_of_numbers 0.014318109000214463
