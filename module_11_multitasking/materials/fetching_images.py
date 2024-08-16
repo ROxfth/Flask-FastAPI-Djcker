@@ -1,10 +1,9 @@
 import logging
 import os
 import time
-import threading
-import multiprocessing
+import threading  # модуль threading позволяет организовать многопоточный вариант
+import multiprocessing  # использование вариантов изолированных процессов
 from typing import List
-
 import requests
 
 logging.basicConfig(level=logging.INFO)
@@ -15,6 +14,7 @@ OUT_PATH: str = 'temp/{}.jpeg'
 
 
 def get_image(url: str, result_path: str) -> None:
+    """ Функция для записи в файл ответа от url-запроса."""
     response: requests.Response = requests.get(url, timeout=(5, 5))
     if response.status_code != 200:
         return
@@ -23,6 +23,7 @@ def get_image(url: str, result_path: str) -> None:
 
 
 def load_images_sequential() -> None:
+    """ Функция для записи 10 url-запросов в файл. """
     start: float = time.time()
     for i in range(10):
         get_image(URL, OUT_PATH.format(i))
@@ -30,32 +31,38 @@ def load_images_sequential() -> None:
 
 
 def load_images_multithreading() -> None:
+    """ Функция позволяет организовать многопоточность потоков. """
     start: float = time.time()
     threads: List[threading.Thread] = []
-    for i in range(10):
-        thread = threading.Thread(target=get_image, args=(URL, OUT_PATH.format(i)))
-        thread.start()
-        threads.append(thread)
+    for i in range(10):  # создание 10 потоков объект Thread модуля threading
+        thread = threading.Thread(target=get_image, args=(URL, OUT_PATH.format(i)))  # Thread создает 1 обязательный
+        # аргумент target=get_image(то что будет вызвано внутри потока, target - должен быть callable), аргумент args -
+        # принимает все позиционные аргументы
+
+        thread.start()  # начало вызова потока
+        threads.append(thread)  # сохраняем объект в список, чтобы можно было обратиться к ним далее
 
     for thread in threads:
-        thread.join()
+        thread.join()  # метод join() - блокирующий, он останавливает ход выполнения программы в этом месте и ждем конца
+        # выполнения работы
 
     logger.info('Done in {:.4}'.format(time.time() - start))
 
 
 def load_images_multiprocessing() -> None:
+    """ Функция позволяет организовать многопоточность процессов. """
     start: float = time.time()
     procs: List[multiprocessing.Process] = []
-    for i in range(10):
+    for i in range(100):
         proc = multiprocessing.Process(
             target=get_image,
             args=(URL, OUT_PATH.format(i)),
         )
         proc.start()
-        procs.append(proc)
-
-    for proc in procs:
-        proc.join()
+    #     procs.append(proc)
+    #
+    # for proc in procs:
+    #     proc.join()
 
     logger.info('Done in {:.4}'.format(time.time() - start))
 

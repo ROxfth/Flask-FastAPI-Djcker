@@ -9,7 +9,7 @@ logger: logging.Logger = logging.getLogger(__name__)
 
 
 class Philosopher(threading.Thread):
-    running: bool = True  # used to check if everyone is finished eating
+    running: bool = True  # используется для проверки того, все ли закончили есть
 
     def __init__(self, left_fork: threading.Lock, right_fork: threading.Lock) -> None:
         super().__init__()
@@ -19,7 +19,7 @@ class Philosopher(threading.Thread):
     def run(self) -> None:
         while self.running:
             logger.info(f'Philosopher {self.name} start thinking.')
-            # Philosopher is thinking (but really is sleeping).
+            # Философ думает (но на самом деле спит).
             time.sleep(random.randint(1, 10))
             logger.info(f'Philosopher {self.name} is hungry.')
             try:
@@ -43,9 +43,9 @@ class Philosopher(threading.Thread):
 
 
 def main() -> None:
-    forks: List[threading.Lock] = [threading.Lock() for n in range(5)]  # initialising array of Lock's i.e forks
+    forks: List[threading.Lock] = [threading.Lock() for n in range(5)]  # инициализация массива ветвей Lock
+    # здесь (i+1)%5 используется для получения правых и левых ветвей по кругу между 1-5
 
-    # here (i+1)%5 is used to get right and left forks circularly between 1-5
     philosophers: List[Philosopher] = [
         Philosopher(forks[i % 5], forks[(i + 1) % 5])
         for i in range(5)

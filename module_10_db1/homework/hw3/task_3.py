@@ -54,7 +54,7 @@ def all_tables_encountered_records(connect: Any) -> str:
     :return: str - возвращает как много записей из таблицы table_1 встречается и в table_2, и в table_3.
     """
     cursor: Any = connect.cursor()
-    cursor.execute("SELECT COUNT(*) FROM table_1 t1 JOIN table_2 t2 ON t1.id = t2.id JOIN table_3 t3 ON t1.id = t3.id")
+    cursor.execute('SELECT COUNT(*) FROM table_1 t1 JOIN table_2 t2 ON t1.id = t2.id JOIN table_3 t3 ON t1.id = t3.id')
     result: Any = cursor.fetchall()[0][0]
     return f'Записи из таблицы table_1 встречается в table_2, и в table_3 - {result} раз(а).'
 
