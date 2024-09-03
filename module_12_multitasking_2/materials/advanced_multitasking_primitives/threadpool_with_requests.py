@@ -19,6 +19,14 @@ def task(url: str):
     return len(response.content)
 
 
+def sequential_approach():
+    start = time.time()
+    for inp in INPUT_VALUES:
+        task(inp)
+    end = time.time()
+    logger.info(f'Time taken in seconds for sequential - {end - start}')
+
+
 def task_execution_with_threadpool():
     pool = ThreadPool(processes=multiprocessing.cpu_count() * 5)
     start = time.time()
@@ -27,14 +35,6 @@ def task_execution_with_threadpool():
     pool.join()
     end = time.time()
     logger.info(f'Time taken in seconds with threadpool - {end - start}')
-
-
-def sequential_approach():
-    start = time.time()
-    for inp in INPUT_VALUES:
-        task(inp)
-    end = time.time()
-    logger.info(f'Time taken in seconds for sequential - {end - start}')
 
 
 def task_execution_with_processpool():

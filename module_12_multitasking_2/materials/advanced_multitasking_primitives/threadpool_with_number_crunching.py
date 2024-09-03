@@ -1,7 +1,7 @@
 import time
 import logging
 import multiprocessing
-from multiprocessing.pool import ThreadPool
+from multiprocessing.pool import ThreadPool  # работает как обычный Pool, но воркерами у него будут потоки
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)

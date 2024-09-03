@@ -11,7 +11,7 @@ def task(number):
 
 
 def apply_async():
-    pool = Pool(processes=2)
+    pool = Pool(processes=2)  # передаем в объект Pool количество процессов, которое хотим передать
     start = time.time()
     input_value = 1000
     result_1 = pool.apply_async(task, [input_value // 2])
@@ -43,7 +43,7 @@ def high_load_map():
     start = time.time()
     input_value = [i for i in range(1, 1000, 100)]
 
-    with Pool(processes=cpu_count()) as pool:
+    with Pool(processes=cpu_count()) as pool:  # cpu_count - возвращает число ядер у процессора
         result = pool.map(task, input_value)
 
     end = time.time()
@@ -52,4 +52,6 @@ def high_load_map():
 
 
 if __name__ == '__main__':
+    apply_async()
+    map()
     high_load_map()
