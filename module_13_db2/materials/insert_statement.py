@@ -2,6 +2,7 @@ import sqlite3
 
 
 class AddingItem:
+    """Добавление продукта"""
     def __init__(self, name: str, description: str, amount: int) -> None:
         self.name: str = name
         self.description: str = description
@@ -9,6 +10,7 @@ class AddingItem:
 
 
 def input_new_item() -> AddingItem:
+    """Ввод информации о продукте"""
     name: str = input("Введите имя продукта\n>")
     description: str = input("Введите описание продукта\n>")
     amount: str = input("Введите остаток на складе\n>")

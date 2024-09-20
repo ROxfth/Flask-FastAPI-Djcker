@@ -4,17 +4,14 @@ get_all_people_by_class_sql: str = """
 SELECT *
     FROM `table_school`
     WHERE class = ?
-    ORDER BY amount_of_money
+    ORDER BY amount_of_money;
 """
 
 
-def get_worst_student_name_by_class_number(
-        c: sqlite3.Cursor,
-        class_number: int,
-) -> str:
+def get_worst_student_name_by_class_number(c: sqlite3.Cursor, class_number: int,):
     c.execute(get_all_people_by_class_sql, (class_number,))
     student_data: tuple = c.fetchone()
-    return student_data[1]
+    return student_data[1], student_data[3]
 
 
 if __name__ == "__main__":

@@ -10,12 +10,20 @@ defeated_enemies = [
     "Кузнецов К.",
 ]
 
+sql_request: str = """
+            DELETE FROM 'table_enemies'
+                WHERE name = ?;
+            """
 
-def remove_all_defeated_enemies(
-        c: sqlite3.Cursor,
-        defeated_enemies: List[str]
-) -> None:
-    ...
+
+def remove_all_defeated_enemies(c: sqlite3.Cursor, def_enemies: List[str]) -> None:
+    """
+    Удаляет из таблицы всех побежденных врагов.
+    :param c: sqlite3.Cursor - курсор
+    :param def_enemies: List[str] - список имен побежденных врагов
+    """
+    for enemy in def_enemies:
+        c.execute(sql_request, (enemy,))
 
 
 if __name__ == "__main__":

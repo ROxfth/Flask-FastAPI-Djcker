@@ -7,10 +7,7 @@ SELECT COUNT(*)
 """
 
 
-def get_stars_count_by_constellation(
-        c: sqlite3.Cursor,
-        constellation_name: str,
-) -> int:
+def get_stars_count_by_constellation(c: sqlite3.Cursor, constellation_name: str) -> int:
     c.execute(sql_request, (constellation_name,))
     request_result: int
     request_result, *_ = c.fetchone()
