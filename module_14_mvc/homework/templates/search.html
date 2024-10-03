@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class='form-style-10'>
+    <h1>Search book!<span>Enter the author's name!</span></h1>
+    <form action='/books/search_books' method='post'>
+
+        <div class='section'><span>2</span>Enter author name</div>
+        <div class='inner-wrap'>
+            {{ form.author }}
+        </div>
+
+        <div class='button-section'>
+            <input type='submit' name='Search book'/>
+        </div>
+    </form>
+</div>
+{% include "book.html"%}
+{% endblock %}
+
+

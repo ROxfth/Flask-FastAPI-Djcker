@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request, jsonify
 from typing import List
 
 from models import init_db, get_all_books, DATA
@@ -40,6 +40,16 @@ def all_books() -> str:
 @app.route('/books/form')
 def get_books_form() -> str:
     return render_template('add_book.html')
+
+
+@app.route('/books/author_name')
+def all_books_author():
+    author_name = request.args.get('author')
+    if author_name:
+        found_books = [book for book in DATA if book['author'] == author_name]
+        return jsonify(found_books)
+    else:
+        return jsonify({'error': 'Не указано имя автора'}), 400
 
 
 if __name__ == '__main__':

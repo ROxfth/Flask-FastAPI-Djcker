@@ -30,7 +30,7 @@ class RegistrationForm(FlaskForm):
     comment: StringField = StringField()
 
 
-@app.route('/registration', methods=['POST'])
+@app.route('/registration', methods=['GET', 'POST'])
 def registration() -> str | tuple[str, int]:
     """Функция проверки регистрации пользователя."""
     form = RegistrationForm()

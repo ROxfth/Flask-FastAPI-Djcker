@@ -5,6 +5,7 @@ DATA: List[dict] = [
     {'id': 0, 'title': 'A Byte of Python', 'author': 'Swaroop C. H.'},
     {'id': 1, 'title': 'Moby-Dick; or, The Whale', 'author': 'Herman Melville'},
     {'id': 3, 'title': 'War and Peace', 'author': 'Leo Tolstoy'},
+    {'id': 3, 'title': 'War and Peace tom 2', 'author': 'Leo Tolstoy'},
 ]
 
 
