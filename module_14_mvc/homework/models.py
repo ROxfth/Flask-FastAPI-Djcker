@@ -39,13 +39,11 @@ def init_db(initial_records: List[dict]) -> None:
                     author TEXT NOT NULL,
                     views INTEGER DEFAULT 0
                 );
-                """
-            )
+                """)
             cursor.executemany("""
                 INSERT INTO table_books (title, author) 
                     VALUES (?, ?);
-                """,
-                [
+                """, [
                     (item['title'], item['author'])
                     for item in initial_records
                 ]
@@ -55,8 +53,7 @@ def init_db(initial_records: List[dict]) -> None:
                 ALTER TABLE table_books 
                 ADD views INTEGER DEFAULT 0
                 ;
-                """
-            )
+                """)
 
 
 def get_all_books() -> List:
