@@ -3,7 +3,7 @@ import sqlite3
 from typing import Any
 
 from flask import Flask, request, jsonify, make_response, Response
-from models import init_db, filling_data
+from models import (init_db, filling_data, get_rooms)
 
 app: Flask = Flask(__name__)
 app.config['WTF_CSRF_ENABLED'] = False

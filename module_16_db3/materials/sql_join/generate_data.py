@@ -69,3 +69,49 @@ def create_tables() -> None:
 
 if __name__ == '__main__':
     create_tables()
+
+
+###################  INNER JOIN  #######################
+# объединение значений из 2-х таблиц
+# select table_1.first_name, table_1.last_name, born_city,  - колонки т1
+#        table_2.first_name, table_2.last_name, born_country  - колонки т2
+# from table_1
+#     inner join table_2
+#         on table_1.first_name = table_2.first_name;  - что нужно сравнить
+
+
+# сортировка количества встречающихся имен по убыванию
+# select table_1.first_name as t1_first_name,  - t1_first_name - как будет называться колонка
+#        table_2.first_name as t2_first_name,  - t2_first_name - как будет называться колонка
+#        count(*) as similarities  - similarities - как будет называться колонка
+# from table_1
+#     inner join table_2
+#         on table_1.first_name = table_2.first_name
+# group by table_1.first_name, table_2.first_name
+# order by COUNT(t1_first_name == t2_first_name) desc;  - desc - по убыванию
+
+
+######### LEFT OUTER JOIN, RIGHT OUTER JOIN #########
+
+# LEFT OUTER JOIN
+# вернет все значения из т1 и добавит из т2
+# select *
+# from table_1 left outer join table_2
+# on table_1.first_name == table_2.first_name;  - по заданному значению
+
+# RIGHT OUTER JOIN в SQLite3 делается так
+# select *
+# from table_2 left outer join table_1
+# on table_1.first_name == table_2.first_name;
+
+
+######## UNION, UNION ALL #########
+# UNION  - все значения без дубликатов
+# select first_name from table_1
+# union
+# select first_name from table_2;
+
+# UNION ALL  - все значения с дубликатами
+# select first_name from table_1
+# union all
+# select first_name from table_2;
