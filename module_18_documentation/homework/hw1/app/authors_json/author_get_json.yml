@@ -1,0 +1,50 @@
+{
+  "summary": "Получение автора по ID",
+  "tags": [
+    "authors"
+  ],
+  "parameters": [
+    {
+      "name": "author_id",
+      "in": "path",
+      "type": "integer",
+      "required": true
+    }
+  ],
+  "responses": {
+    "200": {
+      "description": "Автор",
+      "schema": {
+        "$ref": "#/definitions/Author"
+      }
+    },
+    "400": {
+      "description": "Ошибка валидации"
+    }
+  },
+  "definitions": {
+    "Author": {
+      "type": "object",
+      "properties": {
+        "autor_id": {
+          "readOnly": true,
+          "type": "integer"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "middle_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "first_name",
+        "last_name",
+        "middle_name"
+      ]
+    }
+  }
+}

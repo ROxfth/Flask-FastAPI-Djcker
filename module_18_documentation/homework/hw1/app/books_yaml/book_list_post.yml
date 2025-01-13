@@ -1,0 +1,33 @@
+Создать книгу
+---
+tags:
+  - books
+parameters:
+  - in: body
+    name: book
+    schema:
+      $ref: '#/definitions/Book'
+responses:
+  201:
+    description: Книга была создана
+    schema:
+      $ref: '#/definitions/Book'
+  400:
+    description: Книга не создана
+    schema:
+      $ref: '#/definitions/Book'
+
+definitions:
+  Book:
+    type: object
+    properties:
+      author:
+        type: integer
+      book_id:
+        type: integer
+        readOnly: true
+      title:
+        type: string
+    required:
+      - author
+      - title

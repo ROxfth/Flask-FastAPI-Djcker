@@ -1,0 +1,54 @@
+{
+  "summary": "Добавление автора",
+  "tags": [
+    "authors"
+  ],
+  "parameters": [
+    {
+      "in": "body",
+      "name": "author",
+      "schema": {
+        "$ref": "#/definitions/Author"
+      }
+    }
+  ],
+  "responses": {
+    "201": {
+      "description": "Автор был добавлен",
+      "schema": {
+        "$ref": "#/definitions/Author"
+      }
+    },
+    "404": {
+      "description": "Автор не добавлен",
+      "schema": {
+        "$ref": "#/definitions/Author"
+      }
+    }
+  },
+  "definitions": {
+    "Author": {
+      "type": "object",
+      "properties": {
+        "autor_id": {
+          "readOnly": true,
+          "type": "integer"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "middle_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "first_name",
+        "last_name",
+        "middle_name"
+      ]
+    }
+  }
+}

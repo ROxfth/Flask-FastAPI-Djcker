@@ -1,0 +1,33 @@
+Получение книги по id
+---
+tags:
+  - books
+parameters:
+  - name: book_id
+    in: path
+    type: integer
+    required: true
+responses:
+  '200':
+    description: Информация о книге
+    schema:
+      $ref: '#/definitions/Book'
+  '400':
+    description: Книга не найдена
+    schema:
+      $ref: '#/definitions/Book'
+
+definitions:
+  Book:
+    type: object
+    properties:
+      author:
+        type: integer
+      book_id:
+        type: integer
+        readOnly: true
+      title:
+        type: string
+    required:
+      - author
+      - title

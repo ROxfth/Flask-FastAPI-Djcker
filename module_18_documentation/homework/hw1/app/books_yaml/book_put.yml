@@ -1,0 +1,37 @@
+Обновление книги
+---
+tags:
+  - books
+parameters:
+  - name: book_id
+    in: path
+    type: integer
+    required: true
+  - in: body
+    name: book
+    schema:
+      $ref: '#/definitions/Book'
+responses:
+  '200':
+    description: Книга успешно обновлена
+    schema:
+      $ref: '#/definitions/Book'
+  '400':
+    description: Ошибка валидации
+  '404':
+    description: Книга не найдена
+
+definitions:
+  Book:
+    type: object
+    properties:
+      author:
+        type: integer
+      book_id:
+        type: integer
+        readOnly: true
+      title:
+        type: string
+    required:
+      - author
+      - title

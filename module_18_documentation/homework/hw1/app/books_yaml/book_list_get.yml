@@ -1,0 +1,28 @@
+Отобразить список книг
+---
+tags:
+  - books
+responses:
+  '200':
+    description: Список книг
+    schema:
+      type: array
+      items:
+        $ref: '#/definitions/Book'
+  '400':
+    description: Ошибка валидации
+
+definitions:
+  Book:
+    type: object
+    properties:
+      author:
+        type: integer
+      book_id:
+        type: integer
+        readOnly: true
+      title:
+        type: string
+    required:
+      - author
+      - title

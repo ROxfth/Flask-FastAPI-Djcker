@@ -1,0 +1,29 @@
+Удаление книги по id
+---
+tags:
+  - books
+parameters:
+  - name: book_id
+    in: path
+    type: integer
+    required: true
+responses:
+  '204':
+    description: Книга успешно удалена
+  '404':
+    description: Книга не найдена
+
+definitions:
+  Book:
+    type: object
+    properties:
+      author:
+        type: integer
+      book_id:
+        type: integer
+        readOnly: true
+      title:
+        type: string
+    required:
+      - author
+      - title
