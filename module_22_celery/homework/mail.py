@@ -1,36 +1,57 @@
+import logging
+import os
 import smtplib
-from email import encoders
-from email.mime.base import MIMEBase
 from email.mime.multipart import MIMEMultipart
-
+from email.mime.text import MIMEText
+from email.mime.application import MIMEApplication
 from config import SMTP_HOST, SMTP_PORT, SMTP_PASSWORD, SMTP_USER
 
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 
-def send_email(order_id: str, receiver: str, filename: str):
+
+def send_email(receiver: str, subject: str, body: str, attachments=None) -> None:
     """
-    Отправляет пользователю `receiver` письмо по заказу `order_id` с приложенным файлом `filename`
-
-    Вы можете изменить логику работы данной функции
+    Отправляет пользователю `receiver` письмо по заказу `order_id` с приложенным файлом `filename`.
+    :param receiver: str - получатель письма
+    :param subject: str - тема письма
+    :param body: str - текст письма
+    :param attachments: Any - список вложений
     """
-    with smtplib.SMTP(SMTP_HOST, SMTP_PORT) as server:
-        server.starttls()
-        server.login(SMTP_USER, SMTP_PASSWORD)
 
-        email = MIMEMultipart()
-        email['Subject'] = f'Изображения. Заказ №{order_id}'
-        email['From'] = SMTP_USER
-        email['To'] = receiver
+    msg: MIMEMultipart = MIMEMultipart()
+    msg['From'] = SMTP_USER
+    msg['To'] = receiver
+    msg['Subject'] = subject
+    msg.attach(MIMEText(body, 'plain'))
 
-        with open(filename, 'rb') as attachment:
-            part = MIMEBase('application', 'octet-stream')
-            part.set_payload(attachment.read())
+    if attachments:
+        for attachment in attachments:
+            with open(attachment['path'], 'rb') as f:
+                part = MIMEApplication(f.read(), Name=attachment['name'])
+                part['Content-Disposition'] = f'attachment; filename="{attachment["name"]}"'
+                msg.attach(part)
 
-        encoders.encode_base64(part)
-        part.add_header(
-            'Content-Disposition',
-            f'attachment; filename={filename}'
-        )
-        email.attach(part)
-        text = email.as_string()
+    try:
+        with smtplib.SMTP_SSL(SMTP_HOST, SMTP_PORT, timeout=30) as server:
+            server.login(SMTP_USER, SMTP_PASSWORD)
+            server.send_message(msg)
+            logger.info(f'Email успешно отправлен на {receiver}')
 
-        server.sendmail(SMTP_USER, receiver, text)
+    except smtplib.SMTPException as e:
+        logger.error(f'SMTP ошибка: {str(e)}')
+        raise
+
+    except Exception as e:
+        logger.error(f'Общая ошибка: {str(e)}')
+        raise
+
+    finally:
+        # Очистка временных файлов
+        if attachments:
+            for attachment in attachments:
+                if os.path.exists(attachment['path']):
+                    try:
+                        os.remove(attachment['path'])
+                    except Exception as e:
+                        logger.error(f'Ошибка удаления файла {attachment["path"]}: {str(e)}')
