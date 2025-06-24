@@ -10,7 +10,7 @@ from celery.exceptions import CeleryError
 from celery.result import AsyncResult, GroupResult
 from config import UPLOAD_FOLDER, PROCESSED_FOLDER, ALLOWED_EXTENSIONS, SUBSCRIBERS_FILE
 from werkzeug.utils import secure_filename
-from celery_tasks import celery, create_archive, send_processing_result
+from celery_tasks import celery, send_processing_result
 
 app: Flask = Flask(__name__)
 app.config['MAX_CONTENT_LENGTH'] = 50 * 1024 * 1024
@@ -109,8 +109,7 @@ def blur_images() -> tuple[Response, int]:
         result: GroupResult = processing_group.apply_async()
         results = result.get()
         result_chain: Any | None = chain(
-            create_archive.s(processed_paths=results, email=email),
-            send_processing_result.s()
+            send_processing_result.s(image_paths=results, email=email)
         ).apply_async()
 
         if result_chain is None or result_chain.id is None:
