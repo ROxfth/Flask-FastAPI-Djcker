@@ -1,11 +1,11 @@
 from flask import Flask, request
-import sentry_sdk
+import sentry_sdk  # это система оперативного мониторинга ошибок
 from sentry_sdk.integrations.flask import FlaskIntegration
 import logging
 
 
 sentry_sdk.init(
-    dsn="your-dsn-of-project",
+    dsn="https://8a7529d855454b4339eaae748bfbe1c3@o4509593855918080.ingest.de.sentry.io/4509593857491024",
     integrations=[FlaskIntegration()],
 
     # Set traces_sample_rate to 1.0 to capture 100%

@@ -2,7 +2,8 @@ import time
 import random
 
 from flask import Flask
-from prometheus_flask_exporter import PrometheusMetrics
+from prometheus_flask_exporter import PrometheusMetrics  # Prometheus — это база данных временных рядов.
+# Такие базы специально разработан для обработки данных, связанных со временем.
 
 app = Flask(__name__)
 metrics = PrometheusMetrics(app)
@@ -39,3 +40,4 @@ def oops():
 
 if __name__ == '__main__':
     app.run('0.0.0.0', 5000, threaded=True)
+    #  /metrics - стандартный роут для проверки можно и так, но не удобно, по этому используют Grafana

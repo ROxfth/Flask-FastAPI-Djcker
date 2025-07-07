@@ -23,7 +23,7 @@ class Barman:
 def main():
 
     barman = Barman()
-    for c in range(100):
+    for c in range(1000000):
         barman.add_cocktail_order(Cocktail())
     barman.do_cocktails()
 
