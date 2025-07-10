@@ -3,7 +3,7 @@ import time
 from typing import Union
 
 
-@asyncio.coroutine
+@asyncio.coroutine  # с питона 3,10 не работает
 def print_two_powers(name: str, limit: int, frequency: Union[int, float] = 1):
     for i in range(limit):
         print(name, 2 ** i)

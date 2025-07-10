@@ -1,7 +1,8 @@
 import asyncio
 
 
-loop = asyncio.get_event_loop()
-
-print(loop)
+@asyncio.coroutine
+def coroutine_loop():
+    print('Starting coroutine_loop')
+    yield from asyncio.sleep(1)
 
