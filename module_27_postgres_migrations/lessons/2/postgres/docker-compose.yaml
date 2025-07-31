@@ -1,11 +1,24 @@
-version: '3.2'
 services:
   postgres:
     image: postgres
+    container_name: postgres-1
+    restart: always
     environment:
-      - POSTGRES_USER=admin
-      - POSTGRES_PASSWORD=admin
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
     ports:
       - '5432:5432'
+    networks:
+      custom_net:
+        ipv4_address: 172.30.0.10
     volumes:
       - ./db/:/var/lib/postgresql/data
+      - ./db/postgresql.conf:/etc/postgresql/postgresql.conf
+    command: postgres -c config_file=/etc/postgresql/postgresql.conf
+
+networks:
+  custom_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/16

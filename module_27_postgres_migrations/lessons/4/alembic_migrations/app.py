@@ -6,6 +6,8 @@ Session = sessionmaker(bind=engine)
 session = Session()
 Base = declarative_base()
 
+"""alembic init alembic - инициализация alembic в терминале"""
+
 
 class User(Base):
     __tablename__ = 'user'

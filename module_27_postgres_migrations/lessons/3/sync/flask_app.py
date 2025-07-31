@@ -15,7 +15,8 @@ session = Session()
 class Product(Base):
     __tablename__ = 'products'
 
-    id = Column(Integer, Sequence('product_id_seq'), primary_key=True)
+    id = Column(Integer, Sequence('product_id_seq'), primary_key=True)  # Sequence - это объект, который генерирует
+# числовые значения в определённой последовательности в соответствии с заданной спецификацией
     title = Column(String(200), nullable=False)
     count = Column(Integer, default=0)
     price = Column(Float, default=0)
@@ -36,7 +37,9 @@ class User(Base):
     id = Column(Integer, primary_key=True)
     name = Column(String(50), nullable=False)
     surname = Column(String(50), nullable=True)
-    num = Column(Integer, Identity(minvalue=100, maxvalue=1000, cycle=True))
+    num = Column(Integer, Identity(minvalue=100, maxvalue=1000, cycle=True))  # Identity - позволяет объявлять столбец,
+# как столбец идентификаторов. Его значение автоматически генерируется сервером базы данных с использованием
+# возрастающей или убывающей последовательности
 
     def __repr__(self):
         return f"Пользователь {self.username}"
@@ -66,7 +69,7 @@ def before_request_func():
 @app.route('/products/<int:id>', methods=['DELETE'])
 def delete_product_handler(id: int):
     result = delete(Product).returning(Product.id, Product.title). \
-        where(Product.id == id)
+        where(Product.id == id)  # delete returning удаляем продукт по id и что вернется в запросе id и title
     deleted_row = session.execute(result).fetchone()
     if deleted_row:
         deleted_row_json = dict(id=deleted_row[0], title=deleted_row[1])
@@ -75,9 +78,8 @@ def delete_product_handler(id: int):
 
 @app.route('/products', methods=['POST'])
 def insert_product_handler():
-    insert_query = insert(Product).values(id='2',
-                                         title='новый продукт')
-    # do nothing
+    insert_query = insert(Product).values(id='2', title='новый продукт')
+    # # do nothing
     # do_nothing_stmt = insert_query \
     #     .on_conflict_do_nothing(index_elements=['id'])
     # session.execute(do_nothing_stmt)
@@ -86,9 +88,10 @@ def insert_product_handler():
     do_update_stmt = insert_query \
         .on_conflict_do_update(constraint='products_pkey',
                                set_=dict(title='обновленный продукт'))
+    # session.execute(do_nothing_stmt)
     session.execute(do_update_stmt)
     session.commit()
-    return '',200
+    return '', 200
 
 
 @app.route('/products', methods=['GET'])

@@ -1,18 +1,18 @@
 import uvicorn
-from sqlalchemy import Column, Integer, String, Float, \
-    Sequence, Identity, ForeignKey, select, update
+from sqlalchemy import Column, Integer, String, Float, Sequence, ForeignKey, select, Identity
 from sqlalchemy.orm import relationship, selectinload
 from fastapi import FastAPI
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession
 from sqlalchemy.orm import declarative_base, sessionmaker
 from typing import Dict, Any
+from contextlib import asynccontextmanager
 
 app = FastAPI()
-engine = create_async_engine('postgresql+asyncpg://admin:admin@localhost')
+engine = create_async_engine('postgresql+asyncpg://admin:admin@localhost')  # postgresql+asyncpg - драйвер для
+# асинхронного подключения
 Base = declarative_base()
-async_session = sessionmaker(
-    engine, expire_on_commit=False, class_=AsyncSession
-)
+async_session = sessionmaker(engine, expire_on_commit=False, class_=AsyncSession)  # AsyncSession -
+# expire_on_commit=True - срок действия всех экземпляров сессии будет истекать после каждого коммита
 
 
 class Product(Base):
@@ -29,8 +29,7 @@ class Product(Base):
         return f"Товар {self.title}"
 
     def to_json(self) -> Dict[str, Any]:
-        return {c.name: getattr(self, c.name) for c in
-                self.__table__.columns}
+        return {c.name: getattr(self, c.name) for c in self.__table__.columns}
 
 
 class User(Base):
@@ -42,15 +41,14 @@ class User(Base):
     num = Column(Integer, Identity(minvalue=100, maxvalue=1000, cycle=True))
 
     def __repr__(self):
-        return f"Пользователь {self.username}"
+        return f"Пользователь {self.name}"  # Исправлено: используем self.name вместо self.username
 
     def to_json(self) -> Dict[str, Any]:
-        return {c.name: getattr(self, c.name) for c in
-                self.__table__.columns}
+        return {c.name: getattr(self, c.name) for c in self.__table__.columns}
 
 
-@app.on_event("startup")
-async def startup():
+@asynccontextmanager
+async def lifespan(app: FastAPI):
     async with engine.begin() as conn:
         await conn.run_sync(Base.metadata.drop_all)
         await conn.run_sync(Base.metadata.create_all)
@@ -68,6 +66,10 @@ async def startup():
                 ]
             )
             await session.commit()
+    yield
+
+
+app = FastAPI(lifespan=lifespan)
 
 
 @app.delete('/products/{product_id}', status_code=202)
@@ -75,7 +77,7 @@ async def delete_product_handler(product_id: int):
     async with async_session() as session:
         async with session.begin():
             q = select(Product).where(Product.id == product_id)
-            product = await session.execute()
+            product = await session.execute(q)
             product = product.scalar_one()
             await session.delete(product)
             await session.commit()
@@ -94,12 +96,9 @@ async def insert_product_handler():
 async def get_products_handler():
     async with async_session() as session:
         async with session.begin():
-            # without user
             # q = await session.execute(select(Product))
-            # withuser
             q = await session.execute(
                 select(Product).options(selectinload(Product.user)))
-
             products = q.scalars().all()
             products_list = []
             for p in products:
@@ -110,4 +109,4 @@ async def get_products_handler():
 
 
 if __name__ == '__main__':
-    uvicorn.run("fast_api_app:app.py", port=1111, host='127.0.0.1')
+    uvicorn.run("fast_api_app:app", port=1111, host='127.0.0.1')
