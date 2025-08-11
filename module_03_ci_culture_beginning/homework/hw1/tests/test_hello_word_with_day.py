@@ -3,7 +3,7 @@ import unittest
 
 from freezegun import freeze_time
 
-from homework.hw1.hello_word_with_day import app, GREETINGS
+from .. hello_word_with_day import app, GREETINGS
 
 day_of_week: dict[int, str] = {
     0: 'Хорошего понедельника',

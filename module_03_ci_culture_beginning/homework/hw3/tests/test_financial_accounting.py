@@ -1,7 +1,7 @@
 import datetime
 import unittest
 
-from homework.hw3.financial_accounting import app, add, calculate_year, calculate_month, storage
+from .. financial_accounting import app, add, calculate_year, calculate_month, storage
 
 
 class TestFinancialAccounting(unittest.TestCase):

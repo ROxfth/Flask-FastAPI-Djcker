@@ -13,9 +13,11 @@ def create_app():
 
     from .models import Product, User
 
-    @app.before_first_request
+    @app.before_request
     def before_request_func():
-        db.create_all()
+        if not hasattr(app, 'db_initialized'):
+            db.create_all()
+            app.db_initialized = True
 
     @app.teardown_appcontext
     def shutdown_session(exception=None):

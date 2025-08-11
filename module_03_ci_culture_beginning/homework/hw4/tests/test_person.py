@@ -1,6 +1,6 @@
 import unittest
 
-from homework.hw4.person import Person
+from .. person import Person
 
 
 class TestPerson(unittest.TestCase):

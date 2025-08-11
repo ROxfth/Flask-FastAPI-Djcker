@@ -2,6 +2,7 @@ import pytest
 import math
 
 
-@pytest.mark.parametrize("degree, result", [(25, 5), (36, 6), (4, 2)])
+@pytest.mark.parametrize("degree, result", [(25, 5), (36, 6), (4, 2)])  # декоратор parametrize для указания
+# необходимых нам параметров "degree, result" и список кортежей с примерами [(25, 5), (36, 6), (4, 2)]
 def test_math_sqrt(degree, result):
     assert math.sqrt(degree) == result

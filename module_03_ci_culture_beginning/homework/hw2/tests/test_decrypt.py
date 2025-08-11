@@ -1,6 +1,6 @@
 import unittest
 
-from homework.hw2.decrypt import decrypt
+from .. decrypt import decrypt
 
 
 class TestDecrypt(unittest.TestCase):

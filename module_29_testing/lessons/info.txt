@@ -1,0 +1,21 @@
+pytest - запуск всех тестов в папке
+
+pytest --cache-show - просмотр пройденных и не пройденных тестов в папке .pytest_cache
+
+pytest -v - более подробная инфа по тестам
+
+pytest -v test_functions.py - запуск отдельного файла с тестами
+
+test_functions.py .F..Е. - (.F..Е.) - кол-во тестов в файле=6, "." - пройдкнный тест, "F" - тест упал,
+"Е" - ошибка при прохождении теста
+
+pytest -k math -v - (-k math) - отсеивание тестов по слову math
+
+@pytest.mark.math - декоратор для маркировки тестов по слову math
+pytest -m math - запуск тестов по маркеру math из декораторов @pytest.mark.math
+для прохождения тестов без ошибок pytest -m math в определении маркеров нужен файл pytest.ini с указанием маркеров
+
+pytest --markers - покажет созданные нами маркеры и дефолтные
+
+BDD тестирование
+pytest --generate-missing --feature login.feature   - генерирует код для сценария login.feature
